@@ -1,0 +1,59 @@
+{
+  "id": "d259d80e-eb53-578b-bb65-eeb6d5356ef1",
+  "protocol_version": "phase6-v1",
+  "experiment": "E1",
+  "scenario": "url-heuristic",
+  "dataset_kind": "fixture",
+  "dataset_hash": "33564345c9b8ae5161c793cc5220d43b3d95e0a54904841ab5a1697129e0fd80",
+  "configuration_hash": "5aa4357a56af7d277ba39b373dd8384fbcc7f0d482c2aad10e5da4d51ba71270",
+  "versions": {
+    "heuristic": "url-1.0.0",
+    "policy": "url-policy-1.0.0",
+    "fusion": "hybrid-1.0.0",
+    "model": "url-479e0fe649c40429",
+    "sklearn": "1.9.1",
+    "seed": "1729",
+    "python": "3.12.16"
+  },
+  "started_at": "2026-12-05T00:40:38.176511Z",
+  "finished_at": "2026-12-05T00:40:38.299663Z",
+  "status": "completed",
+  "results": [
+    {
+      "case_id": "1fdfb53a39d78aa44e2f3ba6",
+      "expected": "phishing",
+      "actual": "phishing",
+      "started_at": "2026-12-05T00:40:38.176511Z",
+      "finished_at": "2026-12-05T00:40:38.176511Z",
+      "outcome": "pass",
+      "evidence_ref": "devops-windows-e2e/raw-E1-url-fixture.json"
+    },
+    {
+      "case_id": "2c04585419ed118c26489dfa",
+      "expected": "legitimate",
+      "actual": "legitimate",
+      "started_at": "2026-12-05T00:40:38.176511Z",
+      "finished_at": "2026-12-05T00:40:38.176511Z",
+      "outcome": "pass",
+      "evidence_ref": "devops-windows-e2e/raw-E1-url-fixture.json"
+    },
+    {
+      "case_id": "55f9d9481cc87df5c71e9f80",
+      "expected": "legitimate",
+      "actual": "legitimate",
+      "started_at": "2026-12-05T00:40:38.176511Z",
+      "finished_at": "2026-12-05T00:40:38.176511Z",
+      "outcome": "pass",
+      "evidence_ref": "devops-windows-e2e/raw-E1-url-fixture.json"
+    },
+    {
+      "case_id": "b2b95eea282fc519faea7edf",
+      "expected": "phishing",
+      "actual": "phishing",
+      "started_at": "2026-12-05T00:40:38.176511Z",
+      "finished_at": "2026-12-05T00:40:38.176511Z",
+      "outcome": "pass",
+      "evidence_ref": "devops-windows-e2e/raw-E1-url-fixture.json"
+    }
+  ]
+}

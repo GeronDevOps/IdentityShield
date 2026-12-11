@@ -1,0 +1,16 @@
+{
+  "task": "message",
+  "kind": "fixture",
+  "version": "fixtures-1.0.0",
+  "sha256": "f1122a4e0fdbb72b9acc265eb3e281ad85653316ae90bee6d7593557b1803614",
+  "sources": {
+    "identityshield-fixture": {
+      "reference": "repo:ml/datasets/fixtures/generate.py",
+      "license": "Fixture original para pruebas de IdentityShield",
+      "language": "es"
+    }
+  },
+  "review_reference": "Plantillas ficticias versionadas en ml/datasets/fixtures/generate.py",
+  "no_personal_data_reviewed": true,
+  "limitations": "Corpus pequeño, balanceado y artificial. Solo verifica el funcionamiento del pipeline."
+}

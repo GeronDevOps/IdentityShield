@@ -1,0 +1,36 @@
+{
+  "utc": "2026-12-05T01:20:48.922Z",
+  "metrics": {
+    "total": 2,
+    "high_risk": 1,
+    "alerts": 1,
+    "confirmed_blocks": 2,
+    "revoked_sessions": 0
+  },
+  "filtered": {
+    "total": 0,
+    "confirmed_blocks": 2
+  },
+  "database_stopped": {
+    "health": 200,
+    "ready": 503
+  },
+  "database_restarted": {
+    "ready": 200,
+    "total": 2
+  },
+  "csp_violations": 0,
+  "experiment_view": "empty",
+  "postgres_after_restart": {
+    "total": 2,
+    "high_risk": 1,
+    "alerts": 1,
+    "confirmed_blocks": 2,
+    "revoked_sessions": 0
+  },
+  "runtime_privileges": {
+    "experiment_select": true,
+    "experiment_insert": false,
+    "event_delete": false
+  }
+}

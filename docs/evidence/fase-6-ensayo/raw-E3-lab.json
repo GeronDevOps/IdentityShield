@@ -1,0 +1,166 @@
+{
+  "protocol": "phase6-v1",
+  "experiment": "E3",
+  "dataset_kind": "lab",
+  "dataset_hash": "b339652fa1a5d0f0e8866a184fef827ceb6e8482377a36853f2714ecaea148ab",
+  "configuration_hash": "8305868e0acdaf2ed4b6cfadc43b7f1c94d445127447a362458bbbf5a308b9d5",
+  "versions": {
+    "browser": "159.0.8154.6",
+    "postgres": "17.12",
+    "node": "24.22.1"
+  },
+  "started_at": "2026-12-05T00:55:17.180Z",
+  "finished_at": "2026-12-05T00:55:36.035Z",
+  "rows": [
+    {
+      "started_at": "2026-12-05T00:55:29.159Z",
+      "finished_at": "2026-12-05T00:55:30.736Z",
+      "duration_ms": 1577.0964999999997,
+      "case_id": "password-a-1",
+      "variant": "password-A",
+      "pair": 1,
+      "actual": "accepted",
+      "http_status": 200
+    },
+    {
+      "started_at": "2026-12-05T00:55:30.770Z",
+      "finished_at": "2026-12-05T00:55:30.929Z",
+      "duration_ms": 159.10299999999916,
+      "case_id": "password-b-1",
+      "variant": "password-B",
+      "pair": 1,
+      "actual": "denied",
+      "http_status": 401
+    },
+    {
+      "started_at": "2026-12-05T00:55:30.929Z",
+      "finished_at": "2026-12-05T00:55:31.081Z",
+      "duration_ms": 151.47769999999582,
+      "case_id": "password-b-2",
+      "variant": "password-B",
+      "pair": 2,
+      "actual": "denied",
+      "http_status": 401
+    },
+    {
+      "started_at": "2026-12-05T00:55:31.081Z",
+      "finished_at": "2026-12-05T00:55:31.246Z",
+      "duration_ms": 165.22580000000016,
+      "case_id": "password-a-2",
+      "variant": "password-A",
+      "pair": 2,
+      "actual": "accepted",
+      "http_status": 200
+    },
+    {
+      "started_at": "2026-12-05T00:55:31.295Z",
+      "finished_at": "2026-12-05T00:55:31.520Z",
+      "duration_ms": 225.68389999999636,
+      "case_id": "password-a-3",
+      "variant": "password-A",
+      "pair": 3,
+      "actual": "accepted",
+      "http_status": 200
+    },
+    {
+      "started_at": "2026-12-05T00:55:31.552Z",
+      "finished_at": "2026-12-05T00:55:31.710Z",
+      "duration_ms": 157.376400000001,
+      "case_id": "password-b-3",
+      "variant": "password-B",
+      "pair": 3,
+      "actual": "denied",
+      "http_status": 401
+    },
+    {
+      "started_at": "2026-12-05T00:55:31.847Z",
+      "finished_at": "2026-12-05T00:55:31.962Z",
+      "duration_ms": 114.36869999999908,
+      "case_id": "passkey-b-1",
+      "pair": 1,
+      "variant": "passkey-B",
+      "actual": "accepted",
+      "http_status": 200
+    },
+    {
+      "started_at": "2026-12-05T00:55:32.099Z",
+      "finished_at": "2026-12-05T00:55:32.110Z",
+      "duration_ms": 11.92450000000099,
+      "case_id": "origin-b-1",
+      "variant": "origin-B",
+      "pair": 1,
+      "actual": "browser-denied",
+      "http_status": null
+    },
+    {
+      "started_at": "2026-12-05T00:55:32.228Z",
+      "finished_at": "2026-12-05T00:55:32.357Z",
+      "duration_ms": 128.47750000000087,
+      "case_id": "revoked-b-1",
+      "pair": 1,
+      "variant": "revoked-B",
+      "actual": "denied",
+      "http_status": 401
+    },
+    {
+      "started_at": "2026-12-05T00:55:32.561Z",
+      "finished_at": "2026-12-05T00:55:32.670Z",
+      "duration_ms": 108.73619999999937,
+      "case_id": "passkey-b-2",
+      "pair": 2,
+      "variant": "passkey-B",
+      "actual": "accepted",
+      "http_status": 200
+    },
+    {
+      "started_at": "2026-12-05T00:55:32.765Z",
+      "finished_at": "2026-12-05T00:55:32.769Z",
+      "duration_ms": 4.575799999998708,
+      "case_id": "origin-b-2",
+      "variant": "origin-B",
+      "pair": 2,
+      "actual": "browser-denied",
+      "http_status": null
+    },
+    {
+      "started_at": "2026-12-05T00:55:32.887Z",
+      "finished_at": "2026-12-05T00:55:32.978Z",
+      "duration_ms": 90.95739999999932,
+      "case_id": "revoked-b-2",
+      "pair": 2,
+      "variant": "revoked-B",
+      "actual": "denied",
+      "http_status": 401
+    },
+    {
+      "started_at": "2026-12-05T00:55:33.074Z",
+      "finished_at": "2026-12-05T00:55:33.183Z",
+      "duration_ms": 108.9693000000043,
+      "case_id": "passkey-b-3",
+      "pair": 3,
+      "variant": "passkey-B",
+      "actual": "accepted",
+      "http_status": 200
+    },
+    {
+      "started_at": "2026-12-05T00:55:33.247Z",
+      "finished_at": "2026-12-05T00:55:33.252Z",
+      "duration_ms": 4.7665000000051805,
+      "case_id": "origin-b-3",
+      "variant": "origin-B",
+      "pair": 3,
+      "actual": "browser-denied",
+      "http_status": null
+    },
+    {
+      "started_at": "2026-12-05T00:55:33.360Z",
+      "finished_at": "2026-12-05T00:55:33.457Z",
+      "duration_ms": 97.20999999999913,
+      "case_id": "revoked-b-3",
+      "pair": 3,
+      "variant": "revoked-B",
+      "actual": "denied",
+      "http_status": 401
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "text_c": [0.5, 2.0],
+  "forest_depth": [4, 10],
+  "max_features": 16000,
+  "thresholds": [-0.2, 0.0, 0.2],
+  "abstention_band": 0.08
+}

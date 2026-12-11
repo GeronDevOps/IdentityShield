@@ -1,0 +1,168 @@
+{
+  "test": [
+    {
+      "group": "9fb8c5d0daf2aaa9491380eb",
+      "label": "legitimate",
+      "sample": "1dc9b8bd7961366e6c571420"
+    },
+    {
+      "group": "2b6e85d07a33c6e4fd810e78",
+      "label": "phishing",
+      "sample": "22092207a875d3f2c4408cf4"
+    },
+    {
+      "group": "9fb8c5d0daf2aaa9491380eb",
+      "label": "legitimate",
+      "sample": "ab92a2c146e1990b77fa30a0"
+    },
+    {
+      "group": "2b6e85d07a33c6e4fd810e78",
+      "label": "phishing",
+      "sample": "c6c495337f83902bf7d61e4d"
+    }
+  ],
+  "train": [
+    {
+      "group": "69bc05613c64d7f92fef93fb",
+      "label": "legitimate",
+      "sample": "02cf60d6fd23dd5f5172d405"
+    },
+    {
+      "group": "de4e04d279768457a1af23db",
+      "label": "phishing",
+      "sample": "05959ea17642f443bdcd34b0"
+    },
+    {
+      "group": "92a298e43c2e8f5702c3bfa1",
+      "label": "phishing",
+      "sample": "23fed5fc1f6ba1d029dfc8b8"
+    },
+    {
+      "group": "cbcedf516ffa69e8a5d2654d",
+      "label": "legitimate",
+      "sample": "2ddbb881e59672d806ff5919"
+    },
+    {
+      "group": "92a298e43c2e8f5702c3bfa1",
+      "label": "phishing",
+      "sample": "326e921889b5ec9ca1e2f0e1"
+    },
+    {
+      "group": "e35fc6776a5415acf8bfddad",
+      "label": "legitimate",
+      "sample": "34c7a34a8316eaa4dfbc4293"
+    },
+    {
+      "group": "3cd912946fd0bbcc45bf5f48",
+      "label": "phishing",
+      "sample": "373afffa2e9ddb9a5ab4d843"
+    },
+    {
+      "group": "ccd92ac061f34b7d651f87c4",
+      "label": "phishing",
+      "sample": "388f668df41ca02e4e8af5f1"
+    },
+    {
+      "group": "e35fc6776a5415acf8bfddad",
+      "label": "legitimate",
+      "sample": "3a892072d0e89d5b4e369453"
+    },
+    {
+      "group": "a2368781cdf024fc9e0dbdd4",
+      "label": "phishing",
+      "sample": "4607c4760f1f41137fa1bf90"
+    },
+    {
+      "group": "de4e04d279768457a1af23db",
+      "label": "phishing",
+      "sample": "468a6ca401759e3c19f6a62f"
+    },
+    {
+      "group": "e353dbf137532510ad386c1f",
+      "label": "phishing",
+      "sample": "4fd10091c65e7c64a2069cfb"
+    },
+    {
+      "group": "ec32d25f85bf23e12a71a44c",
+      "label": "legitimate",
+      "sample": "5d0be763e897063b9dab79dd"
+    },
+    {
+      "group": "c57be3107621a7111b8e90fa",
+      "label": "legitimate",
+      "sample": "8e190a3fa219691831c831b6"
+    },
+    {
+      "group": "69bc05613c64d7f92fef93fb",
+      "label": "legitimate",
+      "sample": "921882790162fda0c87d570d"
+    },
+    {
+      "group": "cbcedf516ffa69e8a5d2654d",
+      "label": "legitimate",
+      "sample": "99feb77f2b0bc18859b58adf"
+    },
+    {
+      "group": "e353dbf137532510ad386c1f",
+      "label": "phishing",
+      "sample": "9a1bdcd87b958f4e8603928f"
+    },
+    {
+      "group": "3cd912946fd0bbcc45bf5f48",
+      "label": "phishing",
+      "sample": "9b440d441e468b75271663c0"
+    },
+    {
+      "group": "a2368781cdf024fc9e0dbdd4",
+      "label": "phishing",
+      "sample": "c67424fe339ce06ff9f7f5b9"
+    },
+    {
+      "group": "ec32d25f85bf23e12a71a44c",
+      "label": "legitimate",
+      "sample": "cc6f58eb46cfe57a3d9e92ab"
+    },
+    {
+      "group": "ccd92ac061f34b7d651f87c4",
+      "label": "phishing",
+      "sample": "d4a2a34c86de2b629170abbb"
+    },
+    {
+      "group": "91378fd899bd0e82a2ce0b8b",
+      "label": "legitimate",
+      "sample": "e9c35334bffa86b8466bfa54"
+    },
+    {
+      "group": "91378fd899bd0e82a2ce0b8b",
+      "label": "legitimate",
+      "sample": "ece108b9581f10ef096f4e1d"
+    },
+    {
+      "group": "c57be3107621a7111b8e90fa",
+      "label": "legitimate",
+      "sample": "fa3876486a983dd4762961bc"
+    }
+  ],
+  "validation": [
+    {
+      "group": "fde527cbcd87f8b5994fa29f",
+      "label": "phishing",
+      "sample": "2eca59e782da1fa3960ab530"
+    },
+    {
+      "group": "fde527cbcd87f8b5994fa29f",
+      "label": "phishing",
+      "sample": "32190c2fc71d1b1d0c735d32"
+    },
+    {
+      "group": "a571932f1f119f2a6d18a356",
+      "label": "legitimate",
+      "sample": "68d631dd101dde1618753bd9"
+    },
+    {
+      "group": "a571932f1f119f2a6d18a356",
+      "label": "legitimate",
+      "sample": "7ba23124cff0b17f352e9d5a"
+    }
+  ]
+}

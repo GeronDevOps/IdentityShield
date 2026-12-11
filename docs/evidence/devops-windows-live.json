@@ -1,0 +1,47 @@
+{
+  "http": {
+    "api": 200,
+    "proxy": 200,
+    "neutral": 200
+  },
+  "app": {
+    "openapi_http": 200,
+    "dashboard_http": 200,
+    "unauthenticated_http": 401,
+    "account_a_http": 200,
+    "account_b_password_http": 401,
+    "portal_after_logout_http": 401,
+    "analysis_http": 201,
+    "analyses": {
+      "url": {
+        "id": "887f0ea5-d357-4160-b856-f74778e3d489",
+        "model_version": "url-a0f6f340ddfa8a75",
+        "model_dataset": "fixture",
+        "ml_status": "evaluado"
+      },
+      "message": {
+        "id": "8c85d740-ffbc-4c41-a64c-f05c98702697",
+        "model_version": "message-70d1c9cd19bd37af",
+        "model_dataset": "fixture",
+        "ml_status": "evaluado"
+      }
+    }
+  },
+  "extension_api": {
+    "policy_http": 200,
+    "policy_version": "extension-lab-1.0.0",
+    "host_http": 200,
+    "revoked_http": 401
+  },
+  "database": {
+    "postgresql": "17.12",
+    "db_listen_address": "127.0.0.1",
+    "alembic": "0005_security_dashboard",
+    "persisted_ml_analyses": {
+      "url": 2,
+      "message": 2
+    },
+    "experiment_observations": 79,
+    "account_b_passkeys": 0
+  }
+}

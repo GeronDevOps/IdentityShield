@@ -1,0 +1,9 @@
+dataset_kind,sample,group,algorithm,expected,predicted,score_type,score
+fixture,1dc9b8bd7961366e6c571420,9fb8c5d0daf2aaa9491380eb,logistic,legitimate,legitimate,logit,-0.14271835250623424
+fixture,22092207a875d3f2c4408cf4,2b6e85d07a33c6e4fd810e78,logistic,phishing,phishing,logit,0.286228469957324
+fixture,ab92a2c146e1990b77fa30a0,9fb8c5d0daf2aaa9491380eb,logistic,legitimate,legitimate,logit,-0.14271835250623424
+fixture,c6c495337f83902bf7d61e4d,2b6e85d07a33c6e4fd810e78,logistic,phishing,phishing,logit,0.286228469957324
+fixture,1dc9b8bd7961366e6c571420,9fb8c5d0daf2aaa9491380eb,linear_svm,legitimate,legitimate,margen_svm,-0.2205971146561048
+fixture,22092207a875d3f2c4408cf4,2b6e85d07a33c6e4fd810e78,linear_svm,phishing,phishing,margen_svm,0.45975311943661623
+fixture,ab92a2c146e1990b77fa30a0,9fb8c5d0daf2aaa9491380eb,linear_svm,legitimate,legitimate,margen_svm,-0.2205971146561048
+fixture,c6c495337f83902bf7d61e4d,2b6e85d07a33c6e4fd810e78,linear_svm,phishing,phishing,margen_svm,0.45975311943661623

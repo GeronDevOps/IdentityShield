@@ -1,0 +1,609 @@
+{
+  "protocol": "phase6-v1",
+  "warmup": 5,
+  "target_p95_ms": 500,
+  "started_at": "2026-12-05T05:18:06.463000Z",
+  "finished_at": "2026-12-05T05:18:08.809000Z",
+  "samples": [
+    {
+      "index": 1,
+      "http_status": 201,
+      "total_ms": 29.390400000003865,
+      "analysis_ms": 2.534
+    },
+    {
+      "index": 2,
+      "http_status": 201,
+      "total_ms": 25.113499999999476,
+      "analysis_ms": 3.651
+    },
+    {
+      "index": 3,
+      "http_status": 201,
+      "total_ms": 32.22759999999835,
+      "analysis_ms": 4.478
+    },
+    {
+      "index": 4,
+      "http_status": 201,
+      "total_ms": 22.24369999999908,
+      "analysis_ms": 2.267
+    },
+    {
+      "index": 5,
+      "http_status": 201,
+      "total_ms": 20.69260000000213,
+      "analysis_ms": 2.572
+    },
+    {
+      "index": 6,
+      "http_status": 201,
+      "total_ms": 21.10149999999703,
+      "analysis_ms": 3.295
+    },
+    {
+      "index": 7,
+      "http_status": 201,
+      "total_ms": 20.897799999998824,
+      "analysis_ms": 2.747
+    },
+    {
+      "index": 8,
+      "http_status": 201,
+      "total_ms": 22.673900000001595,
+      "analysis_ms": 2.708
+    },
+    {
+      "index": 9,
+      "http_status": 201,
+      "total_ms": 22.7528999999995,
+      "analysis_ms": 3.031
+    },
+    {
+      "index": 10,
+      "http_status": 201,
+      "total_ms": 27.304699999993318,
+      "analysis_ms": 2.879
+    },
+    {
+      "index": 11,
+      "http_status": 201,
+      "total_ms": 22.681499999998778,
+      "analysis_ms": 3.256
+    },
+    {
+      "index": 12,
+      "http_status": 201,
+      "total_ms": 21.2274000000034,
+      "analysis_ms": 3.045
+    },
+    {
+      "index": 13,
+      "http_status": 201,
+      "total_ms": 23.00760000000446,
+      "analysis_ms": 2.8
+    },
+    {
+      "index": 14,
+      "http_status": 201,
+      "total_ms": 20.265800000001036,
+      "analysis_ms": 2.603
+    },
+    {
+      "index": 15,
+      "http_status": 201,
+      "total_ms": 21.157599999998638,
+      "analysis_ms": 2.76
+    },
+    {
+      "index": 16,
+      "http_status": 201,
+      "total_ms": 20.158400000000256,
+      "analysis_ms": 2.377
+    },
+    {
+      "index": 17,
+      "http_status": 201,
+      "total_ms": 21.282599999998638,
+      "analysis_ms": 2.251
+    },
+    {
+      "index": 18,
+      "http_status": 201,
+      "total_ms": 20.03229999999894,
+      "analysis_ms": 2.317
+    },
+    {
+      "index": 19,
+      "http_status": 201,
+      "total_ms": 20.022299999996903,
+      "analysis_ms": 2.946
+    },
+    {
+      "index": 20,
+      "http_status": 201,
+      "total_ms": 21.467299999996612,
+      "analysis_ms": 2.464
+    },
+    {
+      "index": 21,
+      "http_status": 201,
+      "total_ms": 20.833299999998417,
+      "analysis_ms": 2.509
+    },
+    {
+      "index": 22,
+      "http_status": 201,
+      "total_ms": 19.784499999994296,
+      "analysis_ms": 2.343
+    },
+    {
+      "index": 23,
+      "http_status": 201,
+      "total_ms": 21.009399999995367,
+      "analysis_ms": 2.819
+    },
+    {
+      "index": 24,
+      "http_status": 201,
+      "total_ms": 21.188999999998487,
+      "analysis_ms": 2.518
+    },
+    {
+      "index": 25,
+      "http_status": 201,
+      "total_ms": 24.92389999999432,
+      "analysis_ms": 2.801
+    },
+    {
+      "index": 26,
+      "http_status": 201,
+      "total_ms": 26.565700000006473,
+      "analysis_ms": 3.244
+    },
+    {
+      "index": 27,
+      "http_status": 201,
+      "total_ms": 22.373599999998987,
+      "analysis_ms": 2.064
+    },
+    {
+      "index": 28,
+      "http_status": 201,
+      "total_ms": 20.037199999998847,
+      "analysis_ms": 2.694
+    },
+    {
+      "index": 29,
+      "http_status": 201,
+      "total_ms": 19.428699999996752,
+      "analysis_ms": 2.729
+    },
+    {
+      "index": 30,
+      "http_status": 201,
+      "total_ms": 19.314500000000407,
+      "analysis_ms": 2.095
+    },
+    {
+      "index": 31,
+      "http_status": 201,
+      "total_ms": 20.21759999999631,
+      "analysis_ms": 2.553
+    },
+    {
+      "index": 32,
+      "http_status": 201,
+      "total_ms": 19.418699999994715,
+      "analysis_ms": 2.21
+    },
+    {
+      "index": 33,
+      "http_status": 201,
+      "total_ms": 20.919000000001688,
+      "analysis_ms": 2.506
+    },
+    {
+      "index": 34,
+      "http_status": 201,
+      "total_ms": 20.444100000000617,
+      "analysis_ms": 2.401
+    },
+    {
+      "index": 35,
+      "http_status": 201,
+      "total_ms": 19.787699999993492,
+      "analysis_ms": 2.321
+    },
+    {
+      "index": 36,
+      "http_status": 201,
+      "total_ms": 21.07630000000063,
+      "analysis_ms": 2.207
+    },
+    {
+      "index": 37,
+      "http_status": 201,
+      "total_ms": 20.249400000000605,
+      "analysis_ms": 2.178
+    },
+    {
+      "index": 38,
+      "http_status": 201,
+      "total_ms": 20.618600000001607,
+      "analysis_ms": 2.485
+    },
+    {
+      "index": 39,
+      "http_status": 201,
+      "total_ms": 20.895700000000943,
+      "analysis_ms": 2.347
+    },
+    {
+      "index": 40,
+      "http_status": 201,
+      "total_ms": 22.254000000000815,
+      "analysis_ms": 2.47
+    },
+    {
+      "index": 41,
+      "http_status": 201,
+      "total_ms": 19.80449999999837,
+      "analysis_ms": 2.422
+    },
+    {
+      "index": 42,
+      "http_status": 201,
+      "total_ms": 20.89190000000235,
+      "analysis_ms": 3.029
+    },
+    {
+      "index": 43,
+      "http_status": 201,
+      "total_ms": 20.060899999996764,
+      "analysis_ms": 2.514
+    },
+    {
+      "index": 44,
+      "http_status": 201,
+      "total_ms": 20.068299999999,
+      "analysis_ms": 2.114
+    },
+    {
+      "index": 45,
+      "http_status": 201,
+      "total_ms": 20.99430000000575,
+      "analysis_ms": 2.145
+    },
+    {
+      "index": 46,
+      "http_status": 201,
+      "total_ms": 19.584500000004482,
+      "analysis_ms": 2.267
+    },
+    {
+      "index": 47,
+      "http_status": 201,
+      "total_ms": 20.475800000000163,
+      "analysis_ms": 2.937
+    },
+    {
+      "index": 48,
+      "http_status": 201,
+      "total_ms": 25.65389999999752,
+      "analysis_ms": 2.319
+    },
+    {
+      "index": 49,
+      "http_status": 201,
+      "total_ms": 20.35190000000148,
+      "analysis_ms": 2.588
+    },
+    {
+      "index": 50,
+      "http_status": 201,
+      "total_ms": 19.936600000000908,
+      "analysis_ms": 2.715
+    },
+    {
+      "index": 51,
+      "http_status": 201,
+      "total_ms": 19.638200000001234,
+      "analysis_ms": 2.033
+    },
+    {
+      "index": 52,
+      "http_status": 201,
+      "total_ms": 19.165000000000873,
+      "analysis_ms": 2.328
+    },
+    {
+      "index": 53,
+      "http_status": 201,
+      "total_ms": 19.653800000000047,
+      "analysis_ms": 2.113
+    },
+    {
+      "index": 54,
+      "http_status": 201,
+      "total_ms": 19.284700000003795,
+      "analysis_ms": 2.29
+    },
+    {
+      "index": 55,
+      "http_status": 201,
+      "total_ms": 19.28620000000228,
+      "analysis_ms": 2.042
+    },
+    {
+      "index": 56,
+      "http_status": 201,
+      "total_ms": 18.068299999999,
+      "analysis_ms": 2.558
+    },
+    {
+      "index": 57,
+      "http_status": 201,
+      "total_ms": 20.536700000004203,
+      "analysis_ms": 2.483
+    },
+    {
+      "index": 58,
+      "http_status": 201,
+      "total_ms": 19.182499999995343,
+      "analysis_ms": 1.936
+    },
+    {
+      "index": 59,
+      "http_status": 201,
+      "total_ms": 18.998500000001513,
+      "analysis_ms": 2.032
+    },
+    {
+      "index": 60,
+      "http_status": 201,
+      "total_ms": 20.475800000000163,
+      "analysis_ms": 2.184
+    },
+    {
+      "index": 61,
+      "http_status": 201,
+      "total_ms": 18.25449999999546,
+      "analysis_ms": 1.73
+    },
+    {
+      "index": 62,
+      "http_status": 201,
+      "total_ms": 19.4458999999988,
+      "analysis_ms": 2.328
+    },
+    {
+      "index": 63,
+      "http_status": 201,
+      "total_ms": 19.49250000000029,
+      "analysis_ms": 2.168
+    },
+    {
+      "index": 64,
+      "http_status": 201,
+      "total_ms": 20.139600000002247,
+      "analysis_ms": 2.233
+    },
+    {
+      "index": 65,
+      "http_status": 201,
+      "total_ms": 24.329200000000128,
+      "analysis_ms": 2.626
+    },
+    {
+      "index": 66,
+      "http_status": 201,
+      "total_ms": 20.910900000002584,
+      "analysis_ms": 2.993
+    },
+    {
+      "index": 67,
+      "http_status": 201,
+      "total_ms": 20.09100000000035,
+      "analysis_ms": 1.95
+    },
+    {
+      "index": 68,
+      "http_status": 201,
+      "total_ms": 20.348799999999756,
+      "analysis_ms": 2.534
+    },
+    {
+      "index": 69,
+      "http_status": 201,
+      "total_ms": 20.590799999998126,
+      "analysis_ms": 2.442
+    },
+    {
+      "index": 70,
+      "http_status": 201,
+      "total_ms": 20.91240000000107,
+      "analysis_ms": 2.56
+    },
+    {
+      "index": 71,
+      "http_status": 201,
+      "total_ms": 18.390800000001036,
+      "analysis_ms": 2.109
+    },
+    {
+      "index": 72,
+      "http_status": 201,
+      "total_ms": 17.988799999999173,
+      "analysis_ms": 1.767
+    },
+    {
+      "index": 73,
+      "http_status": 201,
+      "total_ms": 17.50920000000042,
+      "analysis_ms": 1.887
+    },
+    {
+      "index": 74,
+      "http_status": 201,
+      "total_ms": 17.27110000000539,
+      "analysis_ms": 1.738
+    },
+    {
+      "index": 75,
+      "http_status": 201,
+      "total_ms": 20.307400000005146,
+      "analysis_ms": 2.07
+    },
+    {
+      "index": 76,
+      "http_status": 201,
+      "total_ms": 21.296199999997043,
+      "analysis_ms": 2.7
+    },
+    {
+      "index": 77,
+      "http_status": 201,
+      "total_ms": 18.169800000003306,
+      "analysis_ms": 1.536
+    },
+    {
+      "index": 78,
+      "http_status": 201,
+      "total_ms": 18.41429999999673,
+      "analysis_ms": 2.514
+    },
+    {
+      "index": 79,
+      "http_status": 201,
+      "total_ms": 19.15400000000227,
+      "analysis_ms": 2.298
+    },
+    {
+      "index": 80,
+      "http_status": 201,
+      "total_ms": 20.381100000005972,
+      "analysis_ms": 2.263
+    },
+    {
+      "index": 81,
+      "http_status": 201,
+      "total_ms": 19.055099999997765,
+      "analysis_ms": 2.113
+    },
+    {
+      "index": 82,
+      "http_status": 201,
+      "total_ms": 18.67120000000432,
+      "analysis_ms": 2.021
+    },
+    {
+      "index": 83,
+      "http_status": 201,
+      "total_ms": 26.778100000003178,
+      "analysis_ms": 2.404
+    },
+    {
+      "index": 84,
+      "http_status": 201,
+      "total_ms": 18.920200000000477,
+      "analysis_ms": 2.239
+    },
+    {
+      "index": 85,
+      "http_status": 201,
+      "total_ms": 19.37670000000071,
+      "analysis_ms": 1.92
+    },
+    {
+      "index": 86,
+      "http_status": 201,
+      "total_ms": 18.706099999995786,
+      "analysis_ms": 2.004
+    },
+    {
+      "index": 87,
+      "http_status": 201,
+      "total_ms": 18.05340000000433,
+      "analysis_ms": 1.656
+    },
+    {
+      "index": 88,
+      "http_status": 201,
+      "total_ms": 18.46940000000177,
+      "analysis_ms": 2.007
+    },
+    {
+      "index": 89,
+      "http_status": 201,
+      "total_ms": 19.120600000002014,
+      "analysis_ms": 2.381
+    },
+    {
+      "index": 90,
+      "http_status": 201,
+      "total_ms": 19.501299999996263,
+      "analysis_ms": 1.842
+    },
+    {
+      "index": 91,
+      "http_status": 201,
+      "total_ms": 19.24330000000191,
+      "analysis_ms": 2.226
+    },
+    {
+      "index": 92,
+      "http_status": 201,
+      "total_ms": 21.307099999998172,
+      "analysis_ms": 2.614
+    },
+    {
+      "index": 93,
+      "http_status": 201,
+      "total_ms": 19.510500000003958,
+      "analysis_ms": 2.222
+    },
+    {
+      "index": 94,
+      "http_status": 201,
+      "total_ms": 18.666299999997136,
+      "analysis_ms": 2.266
+    },
+    {
+      "index": 95,
+      "http_status": 201,
+      "total_ms": 19.1791000000012,
+      "analysis_ms": 2.318
+    },
+    {
+      "index": 96,
+      "http_status": 201,
+      "total_ms": 19.300799999997253,
+      "analysis_ms": 2.506
+    },
+    {
+      "index": 97,
+      "http_status": 201,
+      "total_ms": 19.386700000002747,
+      "analysis_ms": 2.106
+    },
+    {
+      "index": 98,
+      "http_status": 201,
+      "total_ms": 18.724200000004203,
+      "analysis_ms": 2.14
+    },
+    {
+      "index": 99,
+      "http_status": 201,
+      "total_ms": 19.28349999999773,
+      "analysis_ms": 1.814
+    },
+    {
+      "index": 100,
+      "http_status": 201,
+      "total_ms": 20.46379999999772,
+      "analysis_ms": 2.713
+    }
+  ]
+}

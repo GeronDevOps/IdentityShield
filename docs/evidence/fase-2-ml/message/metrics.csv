@@ -1,0 +1,5 @@
+dataset_kind,partition,algorithm,selected_by_validation,n,decided,coverage,tp,fn,fp,tn,positive_abstentions,negative_abstentions,sensitivity,precision,accuracy,f1,false_positive_rate,false_negative_rate,sensitivity_conservative,f1_conservative
+fixture,validation,logistic,True,4,4,1.0,2,0,0,2,0,0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0
+fixture,test,logistic,True,4,4,1.0,2,0,0,2,0,0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0
+fixture,validation,linear_svm,False,4,4,1.0,2,0,0,2,0,0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0
+fixture,test,linear_svm,False,4,4,1.0,2,0,0,2,0,0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0

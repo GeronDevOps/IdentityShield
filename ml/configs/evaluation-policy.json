@@ -1,0 +1,13 @@
+{
+  "version": "url-policy-1.0.0",
+  "thresholds": {"warn_at": 25, "block_at": 55},
+  "rules": {
+    "weights": {
+      "userinfo": 28, "ip_literal": 22, "internationalized_host": 14,
+      "brand_similarity": 30, "auth_terms": 14, "subdomains": 10, "separators": 10,
+      "long_host": 10, "long_url": 8, "plain_http": 8, "custom_port": 6
+    },
+    "fictional_brands": ["nubaluna", "lumenvalle"],
+    "host_length": 65, "url_length": 160, "subdomains": 3, "separators": 6
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "protocol": "phase6-v1",
+  "E2": {
+    "order": ["A", "B", "B", "A"],
+    "pairs_per_block": 5,
+    "routes": ["riesgo", "legitimo"]
+  },
+  "E3": {
+    "password_order": ["AB", "BA", "AB"],
+    "passkey_rounds": 3
+  },
+  "latency": {"warmup": 5, "samples": 100, "target_p95_ms": 500}
+}

@@ -1,0 +1,18 @@
+{
+  "http": {
+    "api": 200,
+    "proxy": 200,
+    "neutral": 200
+  },
+  "database": {
+    "postgresql": "17.12",
+    "db_listen_address": "127.0.0.1",
+    "alembic": "0005_security_dashboard",
+    "persisted_ml_analyses": {
+      "url": 2,
+      "message": 2
+    },
+    "experiment_observations": 79,
+    "account_b_passkeys": 0
+  }
+}

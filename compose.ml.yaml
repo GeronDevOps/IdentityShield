@@ -1,0 +1,14 @@
+services:
+  api:
+    environment:
+      IDENTITYSHIELD_MODELS_DIR: /models
+      IDENTITYSHIELD_URL_CARD_SHA256: ${IDENTITYSHIELD_URL_CARD_SHA256:-}
+      IDENTITYSHIELD_MESSAGE_CARD_SHA256: ${IDENTITYSHIELD_MESSAGE_CARD_SHA256:-}
+      IDENTITYSHIELD_ALLOW_FIXTURE_MODELS: ${IDENTITYSHIELD_ALLOW_FIXTURE_MODELS:-0}
+    volumes:
+      - type: bind
+        source: ${IDENTITYSHIELD_MODEL_BUNDLES:-./ml/artifacts}
+        target: /models
+        read_only: true
+        bind:
+          create_host_path: false

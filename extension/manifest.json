@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "IdentityShield · Laboratorio",
+  "version": "0.3.0",
+  "description": "Análisis de hosts y prevención declarativa en el laboratorio local de IdentityShield.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAn7Ju41LesKmh8p7GcweXuOo690kf2BE6eMLywiUKaB7gIiiPQp9D2aszhU4sEWXl7zTeHj07M+0kzCtD4hUrvJ1QUPrU3CRmyUNF/Ih/o3HUBeBVUh/zj70q1NqhDJ/B5sD+SqMjsi0bTb6/coBxzH+PDtevyRZYsBivwjXtyUezxR8hWKBLfMAwxw7w5VNXFFwKI9zCcM3uN1VEHc3vo80fYzeqQ3xIpnl7AJpF8Js38M04DTIGZg1fszQ3/k3eo7TM8j9g3KIsikUsKAqjsQ5fySnqay7K9GYNJCpnu+pWZfl7WGBa8GWnUjk0PqI3uuB2X92bMTqHIbUaYr+H5wIDAQAB",
+  "permissions": ["storage", "activeTab", "declarativeNetRequest"],
+  "host_permissions": ["http://localhost:8080/*", "http://127.0.0.1:8081/*"],
+  "background": { "service_worker": "service-worker.js", "type": "module" },
+  "action": { "default_title": "IdentityShield", "default_popup": "popup/index.html" },
+  "web_accessible_resources": [
+    { "resources": ["warning/index.html"], "matches": ["http://127.0.0.1:8081/*"] }
+  ],
+  "content_security_policy": {
+    "extension_pages": "default-src 'none'; script-src 'self'; style-src 'self'; connect-src http://localhost:8080; object-src 'none'; base-uri 'none'; frame-ancestors 'none'"
+  },
+  "incognito": "not_allowed"
+}

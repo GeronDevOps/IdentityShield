@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>IdentityShield · Protección local</title>
+    <link rel="stylesheet" href="../surface.css">
+    <script type="module" src="popup.js"></script>
+  </head>
+  <body class="popup">
+    <main>
+      <header><p class="eyebrow">IdentityShield</p><h1>Protección de laboratorio</h1></header>
+      <dl class="summary" aria-live="polite">
+        <div><dt>Modo</dt><dd id="mode">Consultando</dd></div>
+        <div><dt>Reglas verificadas</dt><dd id="rules">—</dd></div>
+        <div><dt>Última sincronización</dt><dd id="sync">—</dd></div>
+        <div><dt>Política</dt><dd id="policy">—</dd></div>
+      </dl>
+      <section aria-labelledby="mode-title">
+        <h2 id="mode-title">Modo de navegación</h2>
+        <div class="actions">
+          <button id="observe" type="button">Observación</button>
+          <button id="prevent" type="button" class="primary">Activar prevención</button>
+        </div>
+        <p class="muted">La prevención redirige únicamente la ruta neutra de riesgo cuando la regla ya está instalada.</p>
+      </section>
+      <section aria-labelledby="analysis-title">
+        <h2 id="analysis-title">Análisis manual</h2>
+        <label for="host">Host del laboratorio</label>
+        <select id="host">
+          <option value="active">Pestaña activa</option>
+          <option value="127.0.0.1">Sitio neutro (127.0.0.1)</option>
+          <option value="localhost">Portal (localhost)</option>
+        </select>
+        <button id="analyze" type="button">Analizar host</button>
+        <div id="result" aria-live="polite" hidden></div>
+      </section>
+      <section aria-labelledby="api-title">
+        <h2 id="api-title">Conexión a la API</h2>
+        <form id="connect-form">
+          <label for="token">Token del cliente de laboratorio</label>
+          <input id="token" type="password" autocomplete="off" maxlength="43" required>
+          <div class="actions">
+            <button type="submit">Conectar</button>
+            <button type="button" id="sync-button">Sincronizar</button>
+            <button type="button" id="disconnect">Olvidar token</button>
+          </div>
+        </form>
+      </section>
+      <p id="feedback" role="status" class="feedback"></p>
+    </main>
+  </body>
+</html>

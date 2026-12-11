@@ -1,0 +1,46 @@
+{
+  "id": "261dc4c5-4728-5fda-961a-f50612856786",
+  "protocol_version": "phase6-v1",
+  "experiment": "E3",
+  "scenario": "origin-B",
+  "dataset_kind": "lab",
+  "dataset_hash": "b339652fa1a5d0f0e8866a184fef827ceb6e8482377a36853f2714ecaea148ab",
+  "configuration_hash": "1479225c1456244e1fe9e120e7b6cc710fba210ec905cccd9cb736884c174043",
+  "versions": {
+    "browser": "159.0.8154.6",
+    "postgres": "17.12",
+    "node": "24.22.1"
+  },
+  "started_at": "2026-12-05T05:17:51.036000Z",
+  "finished_at": "2026-12-05T05:18:08.813000Z",
+  "status": "completed",
+  "results": [
+    {
+      "case_id": "origin-b-1",
+      "expected": "browser-denied",
+      "actual": "browser-denied",
+      "started_at": "2026-12-05T05:18:05.184000Z",
+      "finished_at": "2026-12-05T05:18:05.195000Z",
+      "outcome": "pass",
+      "evidence_ref": "devops-windows-e2e/raw-E3-lab.json"
+    },
+    {
+      "case_id": "origin-b-2",
+      "expected": "browser-denied",
+      "actual": "browser-denied",
+      "started_at": "2026-12-05T05:18:05.735000Z",
+      "finished_at": "2026-12-05T05:18:05.739000Z",
+      "outcome": "pass",
+      "evidence_ref": "devops-windows-e2e/raw-E3-lab.json"
+    },
+    {
+      "case_id": "origin-b-3",
+      "expected": "browser-denied",
+      "actual": "browser-denied",
+      "started_at": "2026-12-05T05:18:06.239000Z",
+      "finished_at": "2026-12-05T05:18:06.242000Z",
+      "outcome": "pass",
+      "evidence_ref": "devops-windows-e2e/raw-E3-lab.json"
+    }
+  ]
+}

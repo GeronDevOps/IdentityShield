@@ -1,0 +1,46 @@
+{
+  "id": "5aac9cd4-a5d8-509c-9a56-630da4393859",
+  "protocol_version": "phase6-v1",
+  "experiment": "E3",
+  "scenario": "origin-B",
+  "dataset_kind": "lab",
+  "dataset_hash": "b339652fa1a5d0f0e8866a184fef827ceb6e8482377a36853f2714ecaea148ab",
+  "configuration_hash": "8305868e0acdaf2ed4b6cfadc43b7f1c94d445127447a362458bbbf5a308b9d5",
+  "versions": {
+    "browser": "159.0.8154.6",
+    "postgres": "17.12",
+    "node": "24.22.1"
+  },
+  "started_at": "2026-12-05T00:55:17.180000Z",
+  "finished_at": "2026-12-05T00:55:36.035000Z",
+  "status": "completed",
+  "results": [
+    {
+      "case_id": "origin-b-1",
+      "expected": "browser-denied",
+      "actual": "browser-denied",
+      "started_at": "2026-12-05T00:55:32.099000Z",
+      "finished_at": "2026-12-05T00:55:32.110000Z",
+      "outcome": "pass",
+      "evidence_ref": "fase-6-ensayo/raw-E3-lab.json"
+    },
+    {
+      "case_id": "origin-b-2",
+      "expected": "browser-denied",
+      "actual": "browser-denied",
+      "started_at": "2026-12-05T00:55:32.765000Z",
+      "finished_at": "2026-12-05T00:55:32.769000Z",
+      "outcome": "pass",
+      "evidence_ref": "fase-6-ensayo/raw-E3-lab.json"
+    },
+    {
+      "case_id": "origin-b-3",
+      "expected": "browser-denied",
+      "actual": "browser-denied",
+      "started_at": "2026-12-05T00:55:33.247000Z",
+      "finished_at": "2026-12-05T00:55:33.252000Z",
+      "outcome": "pass",
+      "evidence_ref": "fase-6-ensayo/raw-E3-lab.json"
+    }
+  ]
+}

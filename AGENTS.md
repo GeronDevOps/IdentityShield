@@ -1,0 +1,29 @@
+# AGENTS.md — IdentityShield
+
+## Misión y fuentes de verdad
+Desarrollar un sistema defensivo funcional, reproducible y explicable para el trabajo final individual de Seguridad Informática (Universidad de Pamplona, Ingeniería de Sistemas). Leer `REQUIREMENTS.md` y `PLAN.md` antes de cambiar código. `PROMPT_MAESTRO.md` define el encargo de inicio. Este archivo establece las reglas permanentes. Si hay conflicto, prevalecen seguridad y autorización, luego REQUIREMENTS y criterios de aceptación; documentar decisiones y solicitar aclaración solo si bloquean trabajo seguro.
+
+## Forma de trabajo
+- Inspeccionar repositorio, OS, Python, Node, Docker, Git, puertos y recursos disponibles sin modificar el sistema. No asumir herramientas instaladas. Si falta Docker, desarrollar y probar componentes no privilegiados; documentar validación pendiente con PostgreSQL real.
+- Trabajar por fases del PLAN, con entregas verticales funcionales. Crear archivos reales en el workspace; no limitarse a explicaciones. Antes de cambiar archivos existentes revisar `git status` y no revertir trabajo del usuario. No hacer push, publicar, desplegar, borrar datos o instalar globalmente sin permiso.
+- Crear/actualizar `PROJECT_STATUS.md`, `docs/bitacora.md`, `docs/decisiones.md` y `docs/evidence/index.md` en cada hito. Registrar comandos, versiones, configuraciones no secretas, resultados, fallos y mitigaciones reales; conservar pendientes y evidencias. No inventar fallos ni capturas.
+- Ejecutar pruebas pertinentes después de cada cambio y pruebas de regresión al cerrar fase. Reportar comando, código de salida y resumen. Distinguir implementado, probado, fallido, pendiente local, no aplicable y propuesto. Si no se puede ejecutar, no declarar éxito.
+- Mantener módulos pequeños, nombres descriptivos, anotaciones de tipos, Pydantic, dependencias bloqueadas, migraciones Alembic, manejo de errores, documentación en español e identificadores de código en inglés. Evitar dependencias innecesarias, TODO críticos, endpoints ficticios y métricas aleatorias.
+- Mantener `.env.example` sin secretos, `.gitignore`, README reproducible, scripts idempotentes cuando sea viable. No leer, transmitir o publicar credenciales reales, archivos personales, tokens o variables sensibles. No ejecutar artefactos ML no confiables.
+
+## Límites de seguridad y laboratorio
+- Exclusivamente defensa, análisis estático de cadenas y mensajes, cuentas ficticias y entornos locales autorizados. Sin campañas, envíos masivos, clonación de marcas o portales de acceso, formularios señuelo, recolección de contraseñas, interceptación, exfiltración, proxy de credenciales o automatización de acceso a sistemas ajenos.
+- El sitio de prueba de riesgo será una página neutra, explícitamente rotulada, sin campos de credenciales ni reproducción de marcas. Simular exposición de contraseña mediante una fixture predefinida de una cuenta ficticia y una prueba de autenticación del propio portal, no mediante captura de información.
+- No visitar URLs sospechosas, resolver DNS, descargar páginas, seguir redirecciones ni abrir enlaces del dataset. La API no realiza peticiones a destinos enviados por el usuario. No enviar mensajes o navegación a terceros. Usar `.example` como cadenas de prueba y loopback para navegación autorizada. No enlazar muestras peligrosas de forma clicable.
+- Docker publica solo en loopback; PostgreSQL no expuesto al host por defecto; no redes host, modo privilegiado ni acceso al socket Docker desde contenedores. Pedir aprobación antes de acciones privilegiadas, cambios de red, certificados de confianza o instalaciones globales. No alterar protecciones del navegador o sistema.
+- Extensión MV3 con permisos mínimos, ámbito local y opt-in; no inspeccionar inputs, DOM de login, cookies, historial completo, cabeceras de autenticación ni cuerpo de solicitudes. No transmitir fragmentos, query strings ni rutas potencialmente sensibles por defecto. El modo de prevención opera solo sobre reglas previamente cargadas y verificadas dentro del laboratorio; no confundir una advertencia posterior con bloqueo previo.
+- WebAuthn con biblioteca mantenida; validar challenge, origen, RP ID, firma, verificación de usuario y asociación de cuenta; no implementar criptografía manual. No fallback de contraseña para cuentas passkey-only en escenario protegido. No guardar claves privadas ni respuestas completas en logs.
+- Usar autenticación, autorización por rol, CSRF, cookies seguras según entorno, rate limiting, consultas parametrizadas, CORS exacto y salida escapada. Errores genéricos al cliente. Minimizar datos y restringir acceso a registros. Las pruebas negativas son acotadas y sobre el entorno propio.
+
+## ML y evidencia
+- Separar fixtures sintéticas de evaluación real. No inventar datasets, licencias, resultados ni porcentajes. Dividir por grupos (dominio/campaña) antes de ajustar TF-IDF, selección, escalado y umbrales; test intocable. Registrar semilla, procedencia, versión y checksum. No usar información posterior a la etiqueta como predictor.
+- No afirmar que un score heurístico o margen SVM es probabilidad. Clasificación y decisión de bloqueo son métricas distintas. Reportar N/D con denominador cero o sin evidencia. No presentar el laboratorio como prueba de eficacia universal.
+- Nunca llamar "bloqueado" a una regla solo instalada ni a una alerta. Confirmar bloqueo por evidencia del navegador y ausencia de petición al servidor de prueba; si no se dispone de ambas, marcar pendiente o no confirmado.
+
+## Definition of Done
+Un requisito se completa si existe implementación real, criterios de aceptación verificados, pruebas y evidencia reproducible, documentación, y no se conocen fallos críticos sin resolver. Si una validación requiere el equipo del estudiante, registrar instrucciones y resultado pendiente. Nunca crear resultados académicos ficticios.

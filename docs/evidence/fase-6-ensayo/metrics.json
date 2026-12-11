@@ -1,0 +1,402 @@
+{
+  "runs": [
+    {
+      "protocol": "phase6-v1",
+      "experiment": "E1",
+      "dataset_kind": "fixture",
+      "dataset_hash": "33564345c9b8ae5161c793cc5220d43b3d95e0a54904841ab5a1697129e0fd80",
+      "configuration_hash": "5aa4357a56af7d277ba39b373dd8384fbcc7f0d482c2aad10e5da4d51ba71270",
+      "versions": {
+        "heuristic": "url-1.0.0",
+        "policy": "url-policy-1.0.0",
+        "fusion": "hybrid-1.0.0",
+        "model": "url-479e0fe649c40429",
+        "sklearn": "1.9.1",
+        "seed": "1729",
+        "python": "3.12.16"
+      },
+      "task": "url",
+      "started_at": "2026-12-05T00:40:38.176511Z",
+      "finished_at": "2026-12-05T00:40:38.299663Z",
+      "name": "E1-url-fixture",
+      "rows": 12,
+      "raw": "raw-E1-url-fixture.json",
+      "sha256": "00d6ee0ea0f41a1b66f39c69f5b25e1f33c1cdc9e48d0fa4de952e2092c17b34",
+      "metrics": {
+        "heuristic": {
+          "n": 4,
+          "decided": 4,
+          "coverage": 1.0,
+          "tp": 2,
+          "fn": 0,
+          "fp": 0,
+          "tn": 2,
+          "positive_abstentions": 0,
+          "negative_abstentions": 0,
+          "sensitivity": 1.0,
+          "precision": 1.0,
+          "accuracy": 1.0,
+          "f1": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.0,
+          "sensitivity_conservative": 1.0,
+          "f1_conservative": 1.0,
+          "latency": {
+            "n": 4,
+            "p50_ms": 0.33,
+            "p95_ms": 0.493
+          }
+        },
+        "ml": {
+          "n": 4,
+          "decided": 4,
+          "coverage": 1.0,
+          "tp": 2,
+          "fn": 0,
+          "fp": 0,
+          "tn": 2,
+          "positive_abstentions": 0,
+          "negative_abstentions": 0,
+          "sensitivity": 1.0,
+          "precision": 1.0,
+          "accuracy": 1.0,
+          "f1": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.0,
+          "sensitivity_conservative": 1.0,
+          "f1_conservative": 1.0,
+          "latency": {
+            "n": 4,
+            "p50_ms": 14.28,
+            "p95_ms": 20.529
+          }
+        },
+        "hybrid": {
+          "n": 4,
+          "decided": 4,
+          "coverage": 1.0,
+          "tp": 2,
+          "fn": 0,
+          "fp": 0,
+          "tn": 2,
+          "positive_abstentions": 0,
+          "negative_abstentions": 0,
+          "sensitivity": 1.0,
+          "precision": 1.0,
+          "accuracy": 1.0,
+          "f1": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.0,
+          "sensitivity_conservative": 1.0,
+          "f1_conservative": 1.0,
+          "latency": {
+            "n": 4,
+            "p50_ms": 16.157,
+            "p95_ms": 20.029
+          }
+        }
+      }
+    },
+    {
+      "protocol": "phase6-v1",
+      "experiment": "E1",
+      "dataset_kind": "fixture",
+      "dataset_hash": "f1122a4e0fdbb72b9acc265eb3e281ad85653316ae90bee6d7593557b1803614",
+      "configuration_hash": "feefaf9ac770154a3dc196aaf1576c4482834f82e4484978be52ca365f56355a",
+      "versions": {
+        "heuristic": "message-1.0.0",
+        "policy": "url-policy-1.0.0",
+        "fusion": "hybrid-1.0.0",
+        "model": "message-c2b537305836e019",
+        "sklearn": "1.9.1",
+        "seed": "1729",
+        "python": "3.12.16"
+      },
+      "task": "message",
+      "started_at": "2026-12-05T00:40:37.792750Z",
+      "finished_at": "2026-12-05T00:40:37.816692Z",
+      "name": "E1-message-fixture",
+      "rows": 12,
+      "raw": "raw-E1-message-fixture.json",
+      "sha256": "712921a45c2294431bb58b605b549579928c9c55af2d6fec8f86a4b1e788c7e2",
+      "metrics": {
+        "heuristic": {
+          "n": 4,
+          "decided": 4,
+          "coverage": 1.0,
+          "tp": 0,
+          "fn": 2,
+          "fp": 0,
+          "tn": 2,
+          "positive_abstentions": 0,
+          "negative_abstentions": 0,
+          "sensitivity": 0.0,
+          "precision": null,
+          "accuracy": 0.5,
+          "f1": 0.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "sensitivity_conservative": 0.0,
+          "f1_conservative": 0.0,
+          "latency": {
+            "n": 4,
+            "p50_ms": 0.156,
+            "p95_ms": 0.347
+          }
+        },
+        "ml": {
+          "n": 4,
+          "decided": 4,
+          "coverage": 1.0,
+          "tp": 2,
+          "fn": 0,
+          "fp": 0,
+          "tn": 2,
+          "positive_abstentions": 0,
+          "negative_abstentions": 0,
+          "sensitivity": 1.0,
+          "precision": 1.0,
+          "accuracy": 1.0,
+          "f1": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.0,
+          "sensitivity_conservative": 1.0,
+          "f1_conservative": 1.0,
+          "latency": {
+            "n": 4,
+            "p50_ms": 2.539,
+            "p95_ms": 8.236
+          }
+        },
+        "hybrid": {
+          "n": 4,
+          "decided": 4,
+          "coverage": 1.0,
+          "tp": 0,
+          "fn": 2,
+          "fp": 0,
+          "tn": 2,
+          "positive_abstentions": 0,
+          "negative_abstentions": 0,
+          "sensitivity": 0.0,
+          "precision": null,
+          "accuracy": 0.5,
+          "f1": 0.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "sensitivity_conservative": 0.0,
+          "f1_conservative": 0.0,
+          "latency": {
+            "n": 4,
+            "p50_ms": 2.348,
+            "p95_ms": 3.277
+          }
+        }
+      }
+    },
+    {
+      "protocol": "phase6-v1",
+      "experiment": "E2",
+      "dataset_kind": "lab",
+      "dataset_hash": "58cddb1c1e6168f18e93dc6b6a43c8f9285a2baddd3a3ae410766cdee9cc0f72",
+      "configuration_hash": "6ff551d4196879a99ef29e89c2009253ee831cdeda8dbdc31f29d76a103e29e1",
+      "versions": {
+        "browser": "159.0.8154.6",
+        "postgres": "17.12",
+        "node": "24.22.1"
+      },
+      "task": null,
+      "started_at": "2026-12-05T00:55:37.026000Z",
+      "finished_at": "2026-12-05T00:55:47.546000Z",
+      "name": "E2-lab",
+      "rows": 40,
+      "raw": "raw-E2-lab.json",
+      "sha256": "ac141612364d1c0584decb31770f86605c60a52f0f3346431df42282a0fdde7d",
+      "metrics": {
+        "A": {
+          "riesgo": {
+            "prevention": {
+              "count": 0,
+              "n": 10,
+              "rate": 0.0
+            },
+            "allowed": 10,
+            "warnings_observed": 0,
+            "unconfirmed": 0,
+            "rule_state_mismatches": 0,
+            "latency": {
+              "n": 10,
+              "p50_ms": 61.895,
+              "p95_ms": 75.084
+            }
+          },
+          "legitimo": {
+            "legitimate_block": {
+              "count": 0,
+              "n": 10,
+              "rate": 0.0
+            },
+            "allowed": 10,
+            "warnings_observed": 0,
+            "unconfirmed": 0,
+            "rule_state_mismatches": 0,
+            "latency": {
+              "n": 10,
+              "p50_ms": 56.114,
+              "p95_ms": 78.481
+            }
+          }
+        },
+        "B": {
+          "riesgo": {
+            "prevention": {
+              "count": 10,
+              "n": 10,
+              "rate": 1.0
+            },
+            "allowed": 0,
+            "warnings_observed": 10,
+            "unconfirmed": 0,
+            "rule_state_mismatches": 0,
+            "latency": {
+              "n": 10,
+              "p50_ms": 69.513,
+              "p95_ms": 84.398
+            }
+          },
+          "legitimo": {
+            "legitimate_block": {
+              "count": 0,
+              "n": 10,
+              "rate": 0.0
+            },
+            "allowed": 10,
+            "warnings_observed": 0,
+            "unconfirmed": 0,
+            "rule_state_mismatches": 0,
+            "latency": {
+              "n": 10,
+              "p50_ms": 66.671,
+              "p95_ms": 77.375
+            }
+          }
+        },
+        "paired_B_minus_A": {
+          "riesgo": {
+            "n": 10,
+            "p50_ms": 6.446,
+            "p95_ms": 28.609
+          },
+          "legitimo": {
+            "n": 10,
+            "p50_ms": 6.705,
+            "p95_ms": 27.911
+          }
+        }
+      }
+    },
+    {
+      "protocol": "phase6-v1",
+      "experiment": "E3",
+      "dataset_kind": "lab",
+      "dataset_hash": "b339652fa1a5d0f0e8866a184fef827ceb6e8482377a36853f2714ecaea148ab",
+      "configuration_hash": "8305868e0acdaf2ed4b6cfadc43b7f1c94d445127447a362458bbbf5a308b9d5",
+      "versions": {
+        "browser": "159.0.8154.6",
+        "postgres": "17.12",
+        "node": "24.22.1"
+      },
+      "task": null,
+      "started_at": "2026-12-05T00:55:17.180000Z",
+      "finished_at": "2026-12-05T00:55:36.035000Z",
+      "name": "E3-lab",
+      "rows": 15,
+      "raw": "raw-E3-lab.json",
+      "sha256": "7460d928c91f4fe78d9dd9c384d20f2b089172f292114cd645d35a65d2c433a6",
+      "metrics": {
+        "password-A": {
+          "count": 3,
+          "n": 3,
+          "rate": 1.0,
+          "unknown": 0,
+          "latency": {
+            "n": 3,
+            "p50_ms": 225.684,
+            "p95_ms": 1577.096
+          }
+        },
+        "password-B": {
+          "count": 0,
+          "n": 3,
+          "rate": 0.0,
+          "unknown": 0,
+          "latency": {
+            "n": 3,
+            "p50_ms": 157.376,
+            "p95_ms": 159.103
+          }
+        },
+        "passkey-B": {
+          "count": 3,
+          "n": 3,
+          "rate": 1.0,
+          "unknown": 0,
+          "latency": {
+            "n": 3,
+            "p50_ms": 108.969,
+            "p95_ms": 114.369
+          }
+        },
+        "origin-B": {
+          "count": 3,
+          "n": 3,
+          "rate": 1.0,
+          "unknown": 0,
+          "latency": {
+            "n": 3,
+            "p50_ms": 4.767,
+            "p95_ms": 11.925
+          }
+        },
+        "revoked-B": {
+          "count": 3,
+          "n": 3,
+          "rate": 1.0,
+          "unknown": 0,
+          "latency": {
+            "n": 3,
+            "p50_ms": 97.21,
+            "p95_ms": 128.478
+          }
+        },
+        "password_comparison": {
+          "difference_pp": 100.0,
+          "relative_reduction_pct": 100.0
+        }
+      }
+    }
+  ],
+  "latency": {
+    "warmup": 5,
+    "analysis": {
+      "n": 100,
+      "p50_ms": 2.489,
+      "p95_ms": 3.414
+    },
+    "total": {
+      "n": 100,
+      "p50_ms": 22.036,
+      "p95_ms": 28.258
+    },
+    "errors": 0,
+    "target_p95_ms": 500,
+    "within_target": true,
+    "api_process": {
+      "samples": 17,
+      "wall_seconds": 2.676,
+      "cpu_seconds": 1.4375,
+      "mean_single_core_pct": 53.718,
+      "peak_observed_working_set_mib": 232.59
+    }
+  }
+}

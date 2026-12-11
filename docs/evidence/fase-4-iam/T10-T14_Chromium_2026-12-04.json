@@ -1,0 +1,67 @@
+{
+  "utc": "2026-12-04T20:30:48.680Z",
+  "chromium": "159.0.8154.6",
+  "authenticator": "CTAP2 virtual",
+  "observations": [
+    {
+      "testId": "T10",
+      "scenario": "A con contraseña ficticia preconocida",
+      "status": 200
+    },
+    {
+      "testId": "T10",
+      "scenario": "B con la misma contraseña ficticia",
+      "status": 401
+    },
+    {
+      "testId": "T11",
+      "scenario": "Registro desde navigator.credentials.create",
+      "status": 204
+    },
+    {
+      "testId": "T11",
+      "scenario": "Autenticación desde navigator.credentials.get",
+      "status": 200
+    },
+    {
+      "testId": "T14",
+      "scenario": "La sesión del portal carece de acceso administrativo",
+      "status": 401
+    },
+    {
+      "testId": "T12",
+      "scenario": "Reto de otra ceremonia",
+      "status": 401
+    },
+    {
+      "testId": "T12",
+      "scenario": "Paquete local con un origen distinto en clientDataJSON",
+      "status": 401
+    },
+    {
+      "testId": "T12",
+      "scenario": "Firma inválida de una fixture local",
+      "status": 401
+    },
+    {
+      "testId": "T12",
+      "scenario": "Credencial B presentada para otra cuenta passkey-only",
+      "status": 401
+    },
+    {
+      "testId": "T12",
+      "scenario": "Dos verificaciones concurrentes del mismo reto",
+      "status": "200 y 401"
+    },
+    {
+      "testId": "T12",
+      "scenario": "Navegador en 127.0.0.1:8081 bloquea el RP localhost",
+      "status": "SecurityError"
+    },
+    {
+      "testId": "T13",
+      "scenario": "Sesión B revocada desde la interfaz",
+      "status": 401
+    }
+  ]
+}

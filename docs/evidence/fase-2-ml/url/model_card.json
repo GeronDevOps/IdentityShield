@@ -1,0 +1,253 @@
+{
+  "abstention_band": 0.08,
+  "algorithm": "random_forest",
+  "artifact_sha256": "df8999f5cad802a75c7246896c4d3fa4e3e126a7d651e70c27a76a0c147ae444",
+  "dataset_kind": "fixture",
+  "dataset_sha256": "33564345c9b8ae5161c793cc5220d43b3d95e0a54904841ab5a1697129e0fd80",
+  "evaluation": {
+    "comparison": [
+      {
+        "algorithm": "logistic",
+        "parameter": 2.0,
+        "selected_by_validation": false,
+        "test": {
+          "accuracy": 1.0,
+          "coverage": 1.0,
+          "decided": 4,
+          "f1": 1.0,
+          "f1_conservative": 1.0,
+          "false_negative_rate": 0.0,
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "n": 4,
+          "negative_abstentions": 0,
+          "positive_abstentions": 0,
+          "precision": 1.0,
+          "sensitivity": 1.0,
+          "sensitivity_conservative": 1.0,
+          "tn": 2,
+          "tp": 2
+        },
+        "threshold": -0.2,
+        "validation": {
+          "accuracy": 1.0,
+          "coverage": 1.0,
+          "decided": 4,
+          "f1": 1.0,
+          "f1_conservative": 1.0,
+          "false_negative_rate": 0.0,
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "n": 4,
+          "negative_abstentions": 0,
+          "positive_abstentions": 0,
+          "precision": 1.0,
+          "sensitivity": 1.0,
+          "sensitivity_conservative": 1.0,
+          "tn": 2,
+          "tp": 2
+        }
+      },
+      {
+        "algorithm": "linear_svm",
+        "parameter": 2.0,
+        "selected_by_validation": false,
+        "test": {
+          "accuracy": 1.0,
+          "coverage": 1.0,
+          "decided": 4,
+          "f1": 1.0,
+          "f1_conservative": 1.0,
+          "false_negative_rate": 0.0,
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "n": 4,
+          "negative_abstentions": 0,
+          "positive_abstentions": 0,
+          "precision": 1.0,
+          "sensitivity": 1.0,
+          "sensitivity_conservative": 1.0,
+          "tn": 2,
+          "tp": 2
+        },
+        "threshold": -0.2,
+        "validation": {
+          "accuracy": 1.0,
+          "coverage": 1.0,
+          "decided": 4,
+          "f1": 1.0,
+          "f1_conservative": 1.0,
+          "false_negative_rate": 0.0,
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "n": 4,
+          "negative_abstentions": 0,
+          "positive_abstentions": 0,
+          "precision": 1.0,
+          "sensitivity": 1.0,
+          "sensitivity_conservative": 1.0,
+          "tn": 2,
+          "tp": 2
+        }
+      },
+      {
+        "algorithm": "random_forest",
+        "parameter": 4,
+        "selected_by_validation": true,
+        "test": {
+          "accuracy": 1.0,
+          "coverage": 1.0,
+          "decided": 4,
+          "f1": 1.0,
+          "f1_conservative": 1.0,
+          "false_negative_rate": 0.0,
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "n": 4,
+          "negative_abstentions": 0,
+          "positive_abstentions": 0,
+          "precision": 1.0,
+          "sensitivity": 1.0,
+          "sensitivity_conservative": 1.0,
+          "tn": 2,
+          "tp": 2
+        },
+        "threshold": 0.0,
+        "validation": {
+          "accuracy": 1.0,
+          "coverage": 1.0,
+          "decided": 4,
+          "f1": 1.0,
+          "f1_conservative": 1.0,
+          "false_negative_rate": 0.0,
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "n": 4,
+          "negative_abstentions": 0,
+          "positive_abstentions": 0,
+          "precision": 1.0,
+          "sensitivity": 1.0,
+          "sensitivity_conservative": 1.0,
+          "tn": 2,
+          "tp": 2
+        }
+      }
+    ],
+    "holdout_kind": "fixture"
+  },
+  "feature_version": "url-ml-1.0.0",
+  "input_scope": "full_url",
+  "runtime": {
+    "idna": "3.21",
+    "numpy": "2.5.5",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "skops": "0.16.0",
+    "tldextract": "5.4.0"
+  },
+  "task": "url",
+  "threshold": 0.0,
+  "trained_at": "2026-12-04T19:38:25.972557Z",
+  "training": {
+    "configuration": {
+      "abstention_band": 0.08,
+      "forest_depth": [
+        4,
+        10
+      ],
+      "max_features": 16000,
+      "text_c": [
+        0.5,
+        2.0
+      ],
+      "thresholds": [
+        -0.2,
+        0.0,
+        0.2
+      ]
+    },
+    "duplicates_removed": 0,
+    "input_rows": 32,
+    "manifest": {
+      "kind": "fixture",
+      "limitations": "Corpus pequeño, balanceado y artificial. Solo verifica el funcionamiento del pipeline.",
+      "no_personal_data_reviewed": true,
+      "review_reference": "Plantillas ficticias versionadas en ml/datasets/fixtures/generate.py",
+      "sha256": "33564345c9b8ae5161c793cc5220d43b3d95e0a54904841ab5a1697129e0fd80",
+      "sources": {
+        "identityshield-fixture": {
+          "language": "es",
+          "license": "Fixture original para pruebas de IdentityShield",
+          "reference": "repo:ml/datasets/fixtures/generate.py"
+        }
+      },
+      "task": "url",
+      "version": "fixtures-1.0.0"
+    },
+    "pandas": "3.1.2",
+    "parameter": 4,
+    "partitions": {
+      "test": {
+        "groups": [
+          "4a8d22975ea5f179de7e5ee2",
+          "72e9d9648c5516e0f61cdf71"
+        ],
+        "labels": {
+          "legitimate": 2,
+          "phishing": 2
+        },
+        "samples": 4,
+        "sources": {
+          "identityshield-fixture": 4
+        }
+      },
+      "train": {
+        "groups": [
+          "137df448395e36335ebe978d",
+          "3a3c130d169978a41750a64d",
+          "3c07451a6eef36e4262c0aad",
+          "41261cca054e8113636a8d8b",
+          "4d0d73dd56a703778f38f8da",
+          "4d123392e09136f6feb9703b",
+          "70209393bbfc86bed069e299",
+          "7b6a33bc2bb0f3ed05268b08",
+          "7c0be74c42b5696d947672ef",
+          "a22c6318dc5f1ec52b4b4bd5",
+          "a29687cf4c615c923fb8deb1",
+          "d9a50efcb440aad21267daed"
+        ],
+        "labels": {
+          "legitimate": 12,
+          "phishing": 12
+        },
+        "samples": 24,
+        "sources": {
+          "identityshield-fixture": 24
+        }
+      },
+      "validation": {
+        "groups": [
+          "6165ac7c3575cd41bb8fa641",
+          "73d8e64a8e30aa873726bc28"
+        ],
+        "labels": {
+          "legitimate": 2,
+          "phishing": 2
+        },
+        "samples": 4,
+        "sources": {
+          "identityshield-fixture": 4
+        }
+      }
+    },
+    "python": "3.12.16",
+    "seed": 1729
+  },
+  "version": "url-479e0fe649c40429"
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "LocalAddress": "127.0.0.1",
+    "LocalPort": 8000
+  },
+  {
+    "LocalAddress": "127.0.0.1",
+    "LocalPort": 8080
+  },
+  {
+    "LocalAddress": "127.0.0.1",
+    "LocalPort": 8081
+  },
+  {
+    "LocalAddress": "127.0.0.1",
+    "LocalPort": 55433
+  }
+]

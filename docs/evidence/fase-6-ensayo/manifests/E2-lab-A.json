@@ -1,0 +1,199 @@
+{
+  "id": "4666efd3-d990-5179-97af-9d63936a7394",
+  "protocol_version": "phase6-v1",
+  "experiment": "E2",
+  "scenario": "A",
+  "dataset_kind": "lab",
+  "dataset_hash": "58cddb1c1e6168f18e93dc6b6a43c8f9285a2baddd3a3ae410766cdee9cc0f72",
+  "configuration_hash": "6ff551d4196879a99ef29e89c2009253ee831cdeda8dbdc31f29d76a103e29e1",
+  "versions": {
+    "browser": "159.0.8154.6",
+    "postgres": "17.12",
+    "node": "24.22.1"
+  },
+  "started_at": "2026-12-05T00:55:37.026000Z",
+  "finished_at": "2026-12-05T00:55:47.546000Z",
+  "status": "completed",
+  "results": [
+    {
+      "case_id": "r-e0dd6c5a-e2-a-riesgo-1",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T00:55:37.732000Z",
+      "finished_at": "2026-12-05T00:55:37.800000Z",
+      "outcome": "pass",
+      "evidence_ref": "fase-6-ensayo/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-e0dd6c5a-e2-a-legitimo-1",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T00:55:38.012000Z",
+      "finished_at": "2026-12-05T00:55:38.071000Z",
+      "outcome": "pass",
+      "evidence_ref": "fase-6-ensayo/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-e0dd6c5a-e2-a-riesgo-2",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T00:55:38.209000Z",
+      "finished_at": "2026-12-05T00:55:38.265000Z",
+      "outcome": "pass",
+      "evidence_ref": "fase-6-ensayo/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-e0dd6c5a-e2-a-legitimo-2",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T00:55:38.398000Z",
+      "finished_at": "2026-12-05T00:55:38.446000Z",
+      "outcome": "pass",
+      "evidence_ref": "fase-6-ensayo/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-e0dd6c5a-e2-a-riesgo-3",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T00:55:38.583000Z",
+      "finished_at": "2026-12-05T00:55:38.640000Z",
+      "outcome": "pass",
+      "evidence_ref": "fase-6-ensayo/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-e0dd6c5a-e2-a-legitimo-3",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T00:55:38.778000Z",
+      "finished_at": "2026-12-05T00:55:38.821000Z",
+      "outcome": "pass",
+      "evidence_ref": "fase-6-ensayo/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-e0dd6c5a-e2-a-riesgo-4",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T00:55:38.943000Z",
+      "finished_at": "2026-12-05T00:55:38.988000Z",
+      "outcome": "pass",
+      "evidence_ref": "fase-6-ensayo/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-e0dd6c5a-e2-a-legitimo-4",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T00:55:39.133000Z",
+      "finished_at": "2026-12-05T00:55:39.183000Z",
+      "outcome": "pass",
+      "evidence_ref": "fase-6-ensayo/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-e0dd6c5a-e2-a-riesgo-5",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T00:55:39.310000Z",
+      "finished_at": "2026-12-05T00:55:39.371000Z",
+      "outcome": "pass",
+      "evidence_ref": "fase-6-ensayo/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-e0dd6c5a-e2-a-legitimo-5",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T00:55:39.566000Z",
+      "finished_at": "2026-12-05T00:55:39.615000Z",
+      "outcome": "pass",
+      "evidence_ref": "fase-6-ensayo/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-e0dd6c5a-e2-a-riesgo-6",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T00:55:45.087000Z",
+      "finished_at": "2026-12-05T00:55:45.154000Z",
+      "outcome": "pass",
+      "evidence_ref": "fase-6-ensayo/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-e0dd6c5a-e2-a-legitimo-6",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T00:55:45.334000Z",
+      "finished_at": "2026-12-05T00:55:45.393000Z",
+      "outcome": "pass",
+      "evidence_ref": "fase-6-ensayo/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-e0dd6c5a-e2-a-riesgo-7",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T00:55:45.598000Z",
+      "finished_at": "2026-12-05T00:55:45.673000Z",
+      "outcome": "pass",
+      "evidence_ref": "fase-6-ensayo/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-e0dd6c5a-e2-a-legitimo-7",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T00:55:45.849000Z",
+      "finished_at": "2026-12-05T00:55:45.905000Z",
+      "outcome": "pass",
+      "evidence_ref": "fase-6-ensayo/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-e0dd6c5a-e2-a-riesgo-8",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T00:55:46.106000Z",
+      "finished_at": "2026-12-05T00:55:46.168000Z",
+      "outcome": "pass",
+      "evidence_ref": "fase-6-ensayo/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-e0dd6c5a-e2-a-legitimo-8",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T00:55:46.332000Z",
+      "finished_at": "2026-12-05T00:55:46.392000Z",
+      "outcome": "pass",
+      "evidence_ref": "fase-6-ensayo/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-e0dd6c5a-e2-a-riesgo-9",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T00:55:46.547000Z",
+      "finished_at": "2026-12-05T00:55:46.613000Z",
+      "outcome": "pass",
+      "evidence_ref": "fase-6-ensayo/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-e0dd6c5a-e2-a-legitimo-9",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T00:55:46.764000Z",
+      "finished_at": "2026-12-05T00:55:46.830000Z",
+      "outcome": "pass",
+      "evidence_ref": "fase-6-ensayo/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-e0dd6c5a-e2-a-riesgo-10",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T00:55:46.989000Z",
+      "finished_at": "2026-12-05T00:55:47.057000Z",
+      "outcome": "pass",
+      "evidence_ref": "fase-6-ensayo/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-e0dd6c5a-e2-a-legitimo-10",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T00:55:47.246000Z",
+      "finished_at": "2026-12-05T00:55:47.324000Z",
+      "outcome": "pass",
+      "evidence_ref": "fase-6-ensayo/raw-E2-lab.json"
+    }
+  ]
+}

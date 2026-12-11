@@ -1,0 +1,59 @@
+{
+  "id": "08b7404d-545f-5958-8b32-399f921d3e51",
+  "protocol_version": "phase6-v1",
+  "experiment": "E1",
+  "scenario": "message-heuristic",
+  "dataset_kind": "fixture",
+  "dataset_hash": "f1122a4e0fdbb72b9acc265eb3e281ad85653316ae90bee6d7593557b1803614",
+  "configuration_hash": "feefaf9ac770154a3dc196aaf1576c4482834f82e4484978be52ca365f56355a",
+  "versions": {
+    "heuristic": "message-1.0.0",
+    "policy": "url-policy-1.0.0",
+    "fusion": "hybrid-1.0.0",
+    "model": "message-c2b537305836e019",
+    "sklearn": "1.9.1",
+    "seed": "1729",
+    "python": "3.12.16"
+  },
+  "started_at": "2026-12-05T00:40:37.792750Z",
+  "finished_at": "2026-12-05T00:40:37.816692Z",
+  "status": "completed",
+  "results": [
+    {
+      "case_id": "1dc9b8bd7961366e6c571420",
+      "expected": "legitimate",
+      "actual": "legitimate",
+      "started_at": "2026-12-05T00:40:37.792750Z",
+      "finished_at": "2026-12-05T00:40:37.792750Z",
+      "outcome": "pass",
+      "evidence_ref": "devops-windows-e2e/raw-E1-message-fixture.json"
+    },
+    {
+      "case_id": "22092207a875d3f2c4408cf4",
+      "expected": "phishing",
+      "actual": "legitimate",
+      "started_at": "2026-12-05T00:40:37.792750Z",
+      "finished_at": "2026-12-05T00:40:37.792750Z",
+      "outcome": "fail",
+      "evidence_ref": "devops-windows-e2e/raw-E1-message-fixture.json"
+    },
+    {
+      "case_id": "ab92a2c146e1990b77fa30a0",
+      "expected": "legitimate",
+      "actual": "legitimate",
+      "started_at": "2026-12-05T00:40:37.792750Z",
+      "finished_at": "2026-12-05T00:40:37.792750Z",
+      "outcome": "pass",
+      "evidence_ref": "devops-windows-e2e/raw-E1-message-fixture.json"
+    },
+    {
+      "case_id": "c6c495337f83902bf7d61e4d",
+      "expected": "phishing",
+      "actual": "legitimate",
+      "started_at": "2026-12-05T00:40:37.792750Z",
+      "finished_at": "2026-12-05T00:40:37.792750Z",
+      "outcome": "fail",
+      "evidence_ref": "devops-windows-e2e/raw-E1-message-fixture.json"
+    }
+  ]
+}

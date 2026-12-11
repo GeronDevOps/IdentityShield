@@ -1,0 +1,46 @@
+{
+  "id": "9fa25296-cba8-591a-8dc1-20bff519c3f6",
+  "protocol_version": "phase6-v1",
+  "experiment": "E3",
+  "scenario": "revoked-B",
+  "dataset_kind": "lab",
+  "dataset_hash": "b339652fa1a5d0f0e8866a184fef827ceb6e8482377a36853f2714ecaea148ab",
+  "configuration_hash": "8305868e0acdaf2ed4b6cfadc43b7f1c94d445127447a362458bbbf5a308b9d5",
+  "versions": {
+    "browser": "159.0.8154.6",
+    "postgres": "17.12",
+    "node": "24.22.1"
+  },
+  "started_at": "2026-12-05T00:55:17.180000Z",
+  "finished_at": "2026-12-05T00:55:36.035000Z",
+  "status": "completed",
+  "results": [
+    {
+      "case_id": "revoked-b-1",
+      "expected": "denied",
+      "actual": "denied",
+      "started_at": "2026-12-05T00:55:32.228000Z",
+      "finished_at": "2026-12-05T00:55:32.357000Z",
+      "outcome": "pass",
+      "evidence_ref": "fase-6-ensayo/raw-E3-lab.json"
+    },
+    {
+      "case_id": "revoked-b-2",
+      "expected": "denied",
+      "actual": "denied",
+      "started_at": "2026-12-05T00:55:32.887000Z",
+      "finished_at": "2026-12-05T00:55:32.978000Z",
+      "outcome": "pass",
+      "evidence_ref": "fase-6-ensayo/raw-E3-lab.json"
+    },
+    {
+      "case_id": "revoked-b-3",
+      "expected": "denied",
+      "actual": "denied",
+      "started_at": "2026-12-05T00:55:33.360000Z",
+      "finished_at": "2026-12-05T00:55:33.457000Z",
+      "outcome": "pass",
+      "evidence_ref": "fase-6-ensayo/raw-E3-lab.json"
+    }
+  ]
+}

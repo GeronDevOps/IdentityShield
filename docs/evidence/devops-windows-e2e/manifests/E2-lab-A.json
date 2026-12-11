@@ -1,0 +1,199 @@
+{
+  "id": "8a2865ab-e4aa-5729-913e-9d794508f870",
+  "protocol_version": "phase6-v1",
+  "experiment": "E2",
+  "scenario": "A",
+  "dataset_kind": "lab",
+  "dataset_hash": "58cddb1c1e6168f18e93dc6b6a43c8f9285a2baddd3a3ae410766cdee9cc0f72",
+  "configuration_hash": "6ff551d4196879a99ef29e89c2009253ee831cdeda8dbdc31f29d76a103e29e1",
+  "versions": {
+    "browser": "159.0.8154.6",
+    "postgres": "17.12",
+    "node": "24.22.1"
+  },
+  "started_at": "2026-12-05T05:18:22.844000Z",
+  "finished_at": "2026-12-05T05:18:57.669000Z",
+  "status": "completed",
+  "results": [
+    {
+      "case_id": "r-be167416-e2-a-riesgo-1",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T05:18:25.041000Z",
+      "finished_at": "2026-12-05T05:18:25.098000Z",
+      "outcome": "pass",
+      "evidence_ref": "devops-windows-e2e/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-be167416-e2-a-legitimo-1",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T05:18:26.250000Z",
+      "finished_at": "2026-12-05T05:18:26.308000Z",
+      "outcome": "pass",
+      "evidence_ref": "devops-windows-e2e/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-be167416-e2-a-riesgo-2",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T05:18:26.626000Z",
+      "finished_at": "2026-12-05T05:18:26.681000Z",
+      "outcome": "pass",
+      "evidence_ref": "devops-windows-e2e/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-be167416-e2-a-legitimo-2",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T05:18:27.438000Z",
+      "finished_at": "2026-12-05T05:18:27.482000Z",
+      "outcome": "pass",
+      "evidence_ref": "devops-windows-e2e/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-be167416-e2-a-riesgo-3",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T05:18:27.610000Z",
+      "finished_at": "2026-12-05T05:18:27.661000Z",
+      "outcome": "pass",
+      "evidence_ref": "devops-windows-e2e/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-be167416-e2-a-legitimo-3",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T05:18:28.590000Z",
+      "finished_at": "2026-12-05T05:18:28.660000Z",
+      "outcome": "pass",
+      "evidence_ref": "devops-windows-e2e/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-be167416-e2-a-riesgo-4",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T05:18:31.353000Z",
+      "finished_at": "2026-12-05T05:18:31.400000Z",
+      "outcome": "pass",
+      "evidence_ref": "devops-windows-e2e/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-be167416-e2-a-legitimo-4",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T05:18:31.517000Z",
+      "finished_at": "2026-12-05T05:18:31.561000Z",
+      "outcome": "pass",
+      "evidence_ref": "devops-windows-e2e/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-be167416-e2-a-riesgo-5",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T05:18:32.478000Z",
+      "finished_at": "2026-12-05T05:18:32.524000Z",
+      "outcome": "pass",
+      "evidence_ref": "devops-windows-e2e/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-be167416-e2-a-legitimo-5",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T05:18:32.802000Z",
+      "finished_at": "2026-12-05T05:18:32.850000Z",
+      "outcome": "pass",
+      "evidence_ref": "devops-windows-e2e/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-be167416-e2-a-riesgo-6",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T05:18:49.974000Z",
+      "finished_at": "2026-12-05T05:18:50.044000Z",
+      "outcome": "pass",
+      "evidence_ref": "devops-windows-e2e/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-be167416-e2-a-legitimo-6",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T05:18:50.661000Z",
+      "finished_at": "2026-12-05T05:18:50.742000Z",
+      "outcome": "pass",
+      "evidence_ref": "devops-windows-e2e/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-be167416-e2-a-riesgo-7",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T05:18:50.923000Z",
+      "finished_at": "2026-12-05T05:18:50.998000Z",
+      "outcome": "pass",
+      "evidence_ref": "devops-windows-e2e/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-be167416-e2-a-legitimo-7",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T05:18:52.195000Z",
+      "finished_at": "2026-12-05T05:18:52.257000Z",
+      "outcome": "pass",
+      "evidence_ref": "devops-windows-e2e/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-be167416-e2-a-riesgo-8",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T05:18:52.432000Z",
+      "finished_at": "2026-12-05T05:18:52.510000Z",
+      "outcome": "pass",
+      "evidence_ref": "devops-windows-e2e/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-be167416-e2-a-legitimo-8",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T05:18:53.709000Z",
+      "finished_at": "2026-12-05T05:18:53.775000Z",
+      "outcome": "pass",
+      "evidence_ref": "devops-windows-e2e/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-be167416-e2-a-riesgo-9",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T05:18:53.936000Z",
+      "finished_at": "2026-12-05T05:18:54.001000Z",
+      "outcome": "pass",
+      "evidence_ref": "devops-windows-e2e/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-be167416-e2-a-legitimo-9",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T05:18:56.266000Z",
+      "finished_at": "2026-12-05T05:18:56.340000Z",
+      "outcome": "pass",
+      "evidence_ref": "devops-windows-e2e/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-be167416-e2-a-riesgo-10",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T05:18:56.509000Z",
+      "finished_at": "2026-12-05T05:18:56.587000Z",
+      "outcome": "pass",
+      "evidence_ref": "devops-windows-e2e/raw-E2-lab.json"
+    },
+    {
+      "case_id": "r-be167416-e2-a-legitimo-10",
+      "expected": "allowed",
+      "actual": "allowed",
+      "started_at": "2026-12-05T05:18:57.365000Z",
+      "finished_at": "2026-12-05T05:18:57.435000Z",
+      "outcome": "pass",
+      "evidence_ref": "devops-windows-e2e/raw-E2-lab.json"
+    }
+  ]
+}

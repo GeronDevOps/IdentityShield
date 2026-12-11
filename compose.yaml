@@ -1,0 +1,93 @@
+name: identityshield
+
+x-migration-env: &migration-env
+  PGHOST: db
+  PGDATABASE: identityshield
+  PGUSER: identityshield_owner
+  PGPASSWORD: ${POSTGRES_OWNER_PASSWORD:?Genera .env con scripts/init_lab.py}
+
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: identityshield_owner
+      POSTGRES_DB: identityshield
+      POSTGRES_PASSWORD: ${POSTGRES_OWNER_PASSWORD:?Genera .env con scripts/init_lab.py}
+      POSTGRES_API_PASSWORD: ${POSTGRES_API_PASSWORD:?Genera .env con scripts/init_lab.py}
+    command: [postgres, -c, log_min_error_statement=panic]
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./scripts/init_postgres.sh:/docker-entrypoint-initdb.d/10-identityshield.sh:ro
+    healthcheck:
+      test: [CMD, pg_isready, -h, 127.0.0.1, -U, identityshield_owner, -d, identityshield]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    networks: [private]
+
+  migrate:
+    build:
+      context: ./backend
+      target: runtime
+    command: [python, -m, alembic, upgrade, head]
+    environment: *migration-env
+    depends_on:
+      db:
+        condition: service_healthy
+    networks: [private]
+
+  api:
+    build:
+      context: ./backend
+      target: runtime
+    environment:
+      PGHOST: db
+      PGDATABASE: identityshield
+      PGUSER: identityshield_api
+      PGPASSWORD: ${POSTGRES_API_PASSWORD:?Genera .env con scripts/init_lab.py}
+      IDENTITYSHIELD_ORIGIN: ${IDENTITYSHIELD_ORIGIN:-http://localhost:8080}
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/v1/ready', timeout=4).close()"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+    networks: [private]
+
+  web:
+    build:
+      context: ./frontend
+    ports:
+      - '127.0.0.1:8080:8080'
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      test: [CMD, wget, -q, -O, /dev/null, http://127.0.0.1:8080/]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    networks: [private, edge]
+
+  tests:
+    profiles: [test]
+    build:
+      context: ./backend
+      target: tests
+    environment:
+      <<: *migration-env
+      IDENTITYSHIELD_PG_TEST: '1'
+    depends_on:
+      db:
+        condition: service_healthy
+    networks: [private]
+
+networks:
+  private:
+    internal: true
+  edge: {}
+
+volumes:
+  pgdata: {}

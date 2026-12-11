@@ -1,0 +1,141 @@
+{
+  "protocol": "phase6-v1",
+  "experiment": "E1",
+  "dataset_kind": "fixture",
+  "dataset_hash": "f1122a4e0fdbb72b9acc265eb3e281ad85653316ae90bee6d7593557b1803614",
+  "configuration_hash": "feefaf9ac770154a3dc196aaf1576c4482834f82e4484978be52ca365f56355a",
+  "versions": {
+    "heuristic": "message-1.0.0",
+    "policy": "url-policy-1.0.0",
+    "fusion": "hybrid-1.0.0",
+    "model": "message-c2b537305836e019",
+    "sklearn": "1.9.1",
+    "seed": "1729",
+    "python": "3.12.16"
+  },
+  "task": "message",
+  "started_at": "2026-12-05T00:40:37.792750Z",
+  "finished_at": "2026-12-05T00:40:37.816692Z",
+  "rows": [
+    {
+      "case_id": "1dc9b8bd7961366e6c571420",
+      "started_at": "2026-12-05T00:40:37.792750Z",
+      "finished_at": "2026-12-05T00:40:37.792750Z",
+      "duration_ms": 0.3468,
+      "variant": "heuristic",
+      "group": "9fb8c5d0daf2aaa9491380eb",
+      "expected": "legitimate",
+      "actual": "legitimate"
+    },
+    {
+      "case_id": "22092207a875d3f2c4408cf4",
+      "started_at": "2026-12-05T00:40:37.792750Z",
+      "finished_at": "2026-12-05T00:40:37.792750Z",
+      "duration_ms": 0.2175,
+      "variant": "heuristic",
+      "group": "2b6e85d07a33c6e4fd810e78",
+      "expected": "phishing",
+      "actual": "legitimate"
+    },
+    {
+      "case_id": "ab92a2c146e1990b77fa30a0",
+      "started_at": "2026-12-05T00:40:37.792750Z",
+      "finished_at": "2026-12-05T00:40:37.792750Z",
+      "duration_ms": 0.1317,
+      "variant": "heuristic",
+      "group": "9fb8c5d0daf2aaa9491380eb",
+      "expected": "legitimate",
+      "actual": "legitimate"
+    },
+    {
+      "case_id": "c6c495337f83902bf7d61e4d",
+      "started_at": "2026-12-05T00:40:37.792750Z",
+      "finished_at": "2026-12-05T00:40:37.792750Z",
+      "duration_ms": 0.156,
+      "variant": "heuristic",
+      "group": "2b6e85d07a33c6e4fd810e78",
+      "expected": "phishing",
+      "actual": "legitimate"
+    },
+    {
+      "case_id": "1dc9b8bd7961366e6c571420",
+      "started_at": "2026-12-05T00:40:37.792750Z",
+      "finished_at": "2026-12-05T00:40:37.801149Z",
+      "duration_ms": 8.2357,
+      "variant": "ml",
+      "group": "9fb8c5d0daf2aaa9491380eb",
+      "expected": "legitimate",
+      "actual": "legitimate"
+    },
+    {
+      "case_id": "22092207a875d3f2c4408cf4",
+      "started_at": "2026-12-05T00:40:37.801149Z",
+      "finished_at": "2026-12-05T00:40:37.801149Z",
+      "duration_ms": 2.9849,
+      "variant": "ml",
+      "group": "2b6e85d07a33c6e4fd810e78",
+      "expected": "phishing",
+      "actual": "phishing"
+    },
+    {
+      "case_id": "ab92a2c146e1990b77fa30a0",
+      "started_at": "2026-12-05T00:40:37.801149Z",
+      "finished_at": "2026-12-05T00:40:37.809324Z",
+      "duration_ms": 2.5392,
+      "variant": "ml",
+      "group": "9fb8c5d0daf2aaa9491380eb",
+      "expected": "legitimate",
+      "actual": "legitimate"
+    },
+    {
+      "case_id": "c6c495337f83902bf7d61e4d",
+      "started_at": "2026-12-05T00:40:37.809324Z",
+      "finished_at": "2026-12-05T00:40:37.809324Z",
+      "duration_ms": 2.4493,
+      "variant": "ml",
+      "group": "2b6e85d07a33c6e4fd810e78",
+      "expected": "phishing",
+      "actual": "phishing"
+    },
+    {
+      "case_id": "1dc9b8bd7961366e6c571420",
+      "started_at": "2026-12-05T00:40:37.809324Z",
+      "finished_at": "2026-12-05T00:40:37.816692Z",
+      "duration_ms": 3.2772,
+      "variant": "hybrid",
+      "group": "9fb8c5d0daf2aaa9491380eb",
+      "expected": "legitimate",
+      "actual": "legitimate"
+    },
+    {
+      "case_id": "22092207a875d3f2c4408cf4",
+      "started_at": "2026-12-05T00:40:37.816692Z",
+      "finished_at": "2026-12-05T00:40:37.816692Z",
+      "duration_ms": 2.3479,
+      "variant": "hybrid",
+      "group": "2b6e85d07a33c6e4fd810e78",
+      "expected": "phishing",
+      "actual": "legitimate"
+    },
+    {
+      "case_id": "ab92a2c146e1990b77fa30a0",
+      "started_at": "2026-12-05T00:40:37.816692Z",
+      "finished_at": "2026-12-05T00:40:37.816692Z",
+      "duration_ms": 1.7121,
+      "variant": "hybrid",
+      "group": "9fb8c5d0daf2aaa9491380eb",
+      "expected": "legitimate",
+      "actual": "legitimate"
+    },
+    {
+      "case_id": "c6c495337f83902bf7d61e4d",
+      "started_at": "2026-12-05T00:40:37.816692Z",
+      "finished_at": "2026-12-05T00:40:37.816692Z",
+      "duration_ms": 2.8837,
+      "variant": "hybrid",
+      "group": "2b6e85d07a33c6e4fd810e78",
+      "expected": "phishing",
+      "actual": "legitimate"
+    }
+  ]
+}

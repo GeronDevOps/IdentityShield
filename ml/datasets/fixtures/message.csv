@@ -1,0 +1,33 @@
+sample_id,text,label,group_id,source
+message-legitimate-01-17,La biblioteca publica su catálogo para el día 17.,legitimate,message-legitimate-01,identityshield-fixture
+message-legitimate-01-23,La biblioteca publica su catálogo para el día 23.,legitimate,message-legitimate-01,identityshield-fixture
+message-legitimate-02-17,La reunión del taller figura en la agenda 17.,legitimate,message-legitimate-02,identityshield-fixture
+message-legitimate-02-23,La reunión del taller figura en la agenda 23.,legitimate,message-legitimate-02,identityshield-fixture
+message-legitimate-03-17,El museo abre la colección de mapas en sala 17.,legitimate,message-legitimate-03,identityshield-fixture
+message-legitimate-03-23,El museo abre la colección de mapas en sala 23.,legitimate,message-legitimate-03,identityshield-fixture
+message-legitimate-04-17,Se publicó el cuaderno de ejercicios 17.,legitimate,message-legitimate-04,identityshield-fixture
+message-legitimate-04-23,Se publicó el cuaderno de ejercicios 23.,legitimate,message-legitimate-04,identityshield-fixture
+message-legitimate-05-17,El boletín del parque lista senderos en la página 17.,legitimate,message-legitimate-05,identityshield-fixture
+message-legitimate-05-23,El boletín del parque lista senderos en la página 23.,legitimate,message-legitimate-05,identityshield-fixture
+message-legitimate-06-17,El restaurante anuncia la carta del día 17.,legitimate,message-legitimate-06,identityshield-fixture
+message-legitimate-06-23,El restaurante anuncia la carta del día 23.,legitimate,message-legitimate-06,identityshield-fixture
+message-legitimate-07-17,Las inscripciones al curso pasan al aula 17.,legitimate,message-legitimate-07,identityshield-fixture
+message-legitimate-07-23,Las inscripciones al curso pasan al aula 23.,legitimate,message-legitimate-07,identityshield-fixture
+message-legitimate-08-17,La entrega de materiales corresponde al lote 17.,legitimate,message-legitimate-08,identityshield-fixture
+message-legitimate-08-23,La entrega de materiales corresponde al lote 23.,legitimate,message-legitimate-08,identityshield-fixture
+message-phishing-01-17,Ingresa tu contraseña. La ficha de prueba indica un plazo de 17 minutos.,phishing,message-phishing-01,identityshield-fixture
+message-phishing-01-23,Ingresa tu contraseña. La ficha de prueba indica un plazo de 23 minutos.,phishing,message-phishing-01,identityshield-fixture
+message-phishing-02-17,Comparte tu código de acceso. El caso 17 representa un bloqueo de cuenta.,phishing,message-phishing-02,identityshield-fixture
+message-phishing-02-23,Comparte tu código de acceso. El caso 23 representa un bloqueo de cuenta.,phishing,message-phishing-02,identityshield-fixture
+message-phishing-03-17,El caso 17 muestra un aviso urgente que solicita enviar una clave.,phishing,message-phishing-03,identityshield-fixture
+message-phishing-03-23,El caso 23 muestra un aviso urgente que solicita enviar una clave.,phishing,message-phishing-03,identityshield-fixture
+message-phishing-04-17,Proporciona las credenciales ahora mismo. Es el caso sintético 17.,phishing,message-phishing-04,identityshield-fixture
+message-phishing-04-23,Proporciona las credenciales ahora mismo. Es el caso sintético 23.,phishing,message-phishing-04,identityshield-fixture
+message-phishing-05-17,Se pide una contraseña ante una suspensión en este caso de prueba 17.,phishing,message-phishing-05,identityshield-fixture
+message-phishing-05-23,Se pide una contraseña ante una suspensión en este caso de prueba 23.,phishing,message-phishing-05,identityshield-fixture
+message-phishing-06-17,El aviso 17 menciona cierre de cuenta y solicita credenciales.,phishing,message-phishing-06,identityshield-fixture
+message-phishing-06-23,El aviso 23 menciona cierre de cuenta y solicita credenciales.,phishing,message-phishing-06,identityshield-fixture
+message-phishing-07-17,Envía tu código de acceso en 17 horas según el caso de prueba.,phishing,message-phishing-07,identityshield-fixture
+message-phishing-07-23,Envía tu código de acceso en 23 horas según el caso de prueba.,phishing,message-phishing-07,identityshield-fixture
+message-phishing-08-17,La simulación 17 registra una solicitud de contraseña tras una amenaza de bloqueo.,phishing,message-phishing-08,identityshield-fixture
+message-phishing-08-23,La simulación 23 registra una solicitud de contraseña tras una amenaza de bloqueo.,phishing,message-phishing-08,identityshield-fixture

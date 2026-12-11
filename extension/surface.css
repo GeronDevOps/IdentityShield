@@ -1,0 +1,28 @@
+:root { color-scheme: dark; color: #edf4fa; background: #0e1722; font: 14px system-ui, sans-serif; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+h1 { margin: .25rem 0 1rem; font-size: 1.4rem; letter-spacing: -.025em; }
+h2 { margin: 0 0 .6rem; font-size: 1rem; }
+p { line-height: 1.45; }
+.popup { width: 375px; }
+main { padding: 1.1rem; }
+.eyebrow { color: #82e3cb; font-weight: 700; margin: 0; }
+.summary { margin: 0; padding: .7rem; border: 1px solid #30445b; border-radius: .6rem; }
+.summary div { display: flex; justify-content: space-between; align-items: baseline; gap: .5rem; margin: .3rem 0; }
+dd { margin: 0; font-weight: 650; text-align: right; overflow-wrap: anywhere; }
+section { border-top: 1px solid #30445b; padding-top: .8rem; margin-top: .8rem; }
+label { display: block; margin-bottom: .35rem; font-weight: 600; }
+select, input { width: 100%; padding: .48rem; margin-bottom: .55rem; color: inherit; background: #101c2b; border: 1px solid #455e77; border-radius: .4rem; font: inherit; }
+button, .primary { color: inherit; background: #203247; padding: .48rem .62rem; border: 1px solid #405870; border-radius: .45rem; font: inherit; font-weight: 650; cursor: pointer; }
+button:disabled { opacity: .5; cursor: default; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid #82e3cb; outline-offset: 2px; }
+.primary { color: #08231c; background: #82e3cb; border-color: #82e3cb; text-decoration: none; }
+.actions { display: flex; flex-wrap: wrap; gap: .35rem; }
+.muted { color: #b1c1d3; margin: .55rem 0 0; }
+.feedback { color: #ffd4a2; margin: .65rem 0 0; min-height: 1rem; }
+#result { margin-top: .65rem; }
+#result ul { margin: .3rem 0 0; padding-left: 1.2rem; }
+.warning { min-height: 100vh; display: grid; place-items: center; }
+.warning main { width: min(92vw, 650px); padding: clamp(1rem, 6vw, 3rem); border: 1px solid #30445b; border-radius: 1rem; background: #141f2d; }
+.warning h1 { font-size: clamp(1.6rem, 5vw, 2.7rem); }
+.warning .primary { display: inline-block; margin-top: 1rem; }

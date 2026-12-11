@@ -1,0 +1,8 @@
+:root { font: 16px system-ui, sans-serif; color: #edf4fa; background: #0e1722; color-scheme: dark; }
+body { margin: 0; display: grid; place-items: center; min-height: 100vh; }
+main { box-sizing: border-box; width: min(92vw, 720px); padding: clamp(1rem, 6vw, 3rem); border: 1px solid #30445b; border-radius: 1rem; background: #141f2d; }
+.label { color: #82e3cb; font-weight: 700; }
+h1 { margin: .45rem 0 .9rem; font-size: clamp(1.65rem, 5vw, 2.75rem); }
+nav { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1.35rem; }
+a { color: #82e3cb; }
+a:focus-visible { outline: 2px solid #82e3cb; outline-offset: 3px; }
